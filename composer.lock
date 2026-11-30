@@ -981,24 +981,24 @@
         },
         {
             "name": "getkirby/cli",
-            "version": "2.0.0",
+            "version": "2.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/getkirby/cli.git",
-                "reference": "ccd3fd32455322396af71cca153e4c48ecaba476"
+                "reference": "4ef8f0105c3357d7cf23674694d48252ef6bf3ed"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/getkirby/cli/zipball/ccd3fd32455322396af71cca153e4c48ecaba476",
-                "reference": "ccd3fd32455322396af71cca153e4c48ecaba476",
+                "url": "https://api.github.com/repos/getkirby/cli/zipball/4ef8f0105c3357d7cf23674694d48252ef6bf3ed",
+                "reference": "4ef8f0105c3357d7cf23674694d48252ef6bf3ed",
                 "shasum": ""
             },
             "require": {
                 "composer-runtime-api": "^2.2",
                 "ext-zip": "*",
-                "guzzlehttp/guzzle": "^8.3.1",
-                "league/climate": "^3.12.0",
-                "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0"
+                "guzzlehttp/guzzle": "^8.6.0",
+                "league/climate": "^3.12.1",
+                "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "bin": [
                 "bin/kirby"
@@ -1010,7 +1010,10 @@
                         "src/",
                         "tests/"
                     ]
-                }
+                },
+                "exclude-from-classmap": [
+                    "tests/tmp/"
+                ]
             },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
@@ -1043,8 +1046,8 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-11-04T12:44:42+00:00",
-            "published-time": "2026-11-04T12:46:26+00:00"
+            "time": "2026-11-24T10:48:47+00:00",
+            "published-time": "2026-11-24T10:51:40+00:00"
         },
         {
             "name": "getkirby/cms",
