@@ -6,13 +6,16 @@ loadenv([
     'dir' => realpath(__DIR__ . '/../../'),
 ]);
 
+// The `intl` date handler ignores setlocale(); it formats with ICU's default locale.
+Locale::setDefault('de_DE');
+
 return [
     'debug' => filter_var(env('APP_DEBUG'), FILTER_VALIDATE_BOOLEAN),
     'url' => env('APP_URL'),
     'slugs' => 'de',
     'locale' => 'de_DE.utf-8',
     'date' => [
-        'handler' => 'strftime',
+        'handler' => 'intl',
     ],
     'auth' => require __DIR__ . '/auth.php',
     'panel' => require __DIR__ . '/panel.php',

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Website for the **Förderverein Familienzentrum Einsteinstraße** (a German parents' association). Built on **Kirby CMS 5** (PHP 8.3) with a **Vite + Tailwind CSS 4** frontend. German-only (`slugs: de`, `locale: de_DE.utf-8`).
+Website for the **Förderverein Familienzentrum Einsteinstraße** (a German parents' association). Built on **Kirby CMS 5** (PHP 8.4) with a **Vite + Tailwind CSS 4** frontend. German-only (`slugs: de`, `locale: de_DE.utf-8`).
 
 ## Commands
 
@@ -14,14 +14,14 @@ Website for the **Förderverein Familienzentrum Einsteinstraße** (a German pare
 - `pnpm build` — production build into `public/build/`
 - `pnpm copy-icons` — re-runs the icon transformer
 
-### Backend (composer / PHP 8.3)
+### Backend (composer / PHP 8.4)
 - `composer install` — installs Kirby + plugins. Kirby is placed in `/kirby` (gitignored) by `getkirby/composer-installer`. `post-autoload-dump.php` patches `vendor/autoload.php` to set `KIRBY_HELPER_E = false` (guarded so a second regen is safe).
 - `composer start` — runs `php -S localhost:8000 -t public/ kirby/router.php`. `-t public/` is required so static assets and the build manifest resolve.
 - `vendor/bin/pest` — run all tests
 - `vendor/bin/pest --filter=SomeTest` — run a single test
 - `composer analyze` — PHPStan level 8 (paths: `site/models`, `site/controllers`)
 - `vendor/bin/kirby types:create` — regenerate `types.php` IDE stubs after blueprint changes
-- `composer.json` config pins `platform.php = "8.3"` so the lock file resolves against 8.3 regardless of dev PHP
+- `composer.json` config pins `platform.php = "8.4"` so the lock file resolves against 8.4 regardless of dev PHP
 
 ### Environment
 - `.env` (gitignored) is loaded by `bnomei/kirby3-dotenv` from the project root. `.env.ci` is copied to `.env` in CI.
@@ -108,7 +108,7 @@ site/config/
 ### CI
 - `.github/workflows/test.yml` — Pest on push/PR to `main`.
 - `.github/workflows/phpstan.yml` — PHPStan on push/PR to `main`.
-- `.github/actions/setup-php-composer` — composite action setting up PHP 8.3 + composer install with cache.
+- `.github/actions/setup-php-composer` — composite action setting up PHP 8.4 + composer install with cache.
 
 ## Code style
 

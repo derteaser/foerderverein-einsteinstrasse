@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e7970460a5fe9b2ff47341468ccc3227",
+    "content-hash": "43b7b86884685a9626479fd8440c0f88",
     "packages": [
         {
             "name": "bnomei/kirby3-dotenv",
@@ -9544,11 +9544,11 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": "~8.3.0"
+        "php": "~8.4.0"
     },
     "platform-dev": {},
     "platform-overrides": {
-        "php": "8.3"
+        "php": "8.4"
     },
     "plugin-api-version": "2.11.0"
 }

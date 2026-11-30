@@ -39,4 +39,4 @@ jobs:
         script: |
           cd einstein
           git pull
-          php83 /usr/bin/composer install --no-dev -d ${PWD}
+          php84 /usr/bin/composer install --no-dev -d ${PWD}

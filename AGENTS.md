@@ -27,7 +27,7 @@ This is a community-trust site (parents, supporters) — keep things accessible:
 
 - Production lives at `https://www.foerderverein-familienzentrum-einsteinstrasse-neuss.de` on a shared-hosting Apache server.
 - Deploy is SSH `git pull && composer install --no-dev` triggered by GitHub Actions on push to `main`.
-- PHP 8.3 (`php83` binary on prod).
+- PHP 8.4 (`php84` binary on prod).
 - Kirby 5 license is required for production; activate locally via panel, then SCP `site/config/.license` to the server. The file is gitignored.
 
 ## Things to avoid
