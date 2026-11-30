@@ -3,5 +3,5 @@ headline: Artikel
 parent: site.find("blog")
 template: article
 empty: Noch keine Artikel vorhanden
-info: "{{ page.date.toDate('%d.%m.%Y') }}"
+info: "{{ page.date.toDate('dd.MM.y') }}"
 sortBy: date desc
