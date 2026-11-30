@@ -29,7 +29,7 @@
             @endif
             <div class="py-16 px-10 text-center print:py-0 print:px-0 print:text-left">
               <h3 class="mb-4 text-lg text-blue-800 font-bold uppercase font-heading">{{ $feature->headline() }}</h3>
-              <div class="prose prose-gray-500">{{ $feature->intro() }}</div>
+              <div class="prose prose-gray-500">{!! $feature->intro() !!}</div>
             </div>
           </div>
         @endif

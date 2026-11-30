@@ -21,7 +21,7 @@
           @foreach ($steps as $index => $step)
             <div class="w-full lg:w-1/2 px-5 mb-8 print:flex print:items-center">
               <span class="flex justify-center items-center mb-4 w-20 h-12 clip-path-both bg-blue-300 text-2xl text-blue-800 font-bold">{{ $index + 1 }}</span>
-              <p class="text-base text-white print:text-black">{{ $step->description() }}</p>
+              <p class="text-base text-white print:text-black">{!! $step->description() !!}</p>
             </div>
           @endforeach
         </div>

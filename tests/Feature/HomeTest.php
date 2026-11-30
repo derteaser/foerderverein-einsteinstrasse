@@ -12,3 +12,12 @@ it('renders home page with home template', function () {
 
   expect($page->template()->name())->toBe('home');
 });
+
+it('renders writer field HTML unescaped', function () {
+  $response = $this->get($this->site()->homePage()->url());
+
+  $response
+    ->assertSeeHtml('<a href="https://www.paypal.com/paypalme/fvkitaeinstein"')
+    ->assertDontSee('&lt;p&gt;', false)
+    ->assertDontSee('&lt;a ', false);
+});
