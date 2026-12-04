@@ -25,7 +25,7 @@ Website for the **Förderverein Familienzentrum Einsteinstraße** (a German pare
 
 ### Environment
 - `.env` (gitignored) is loaded by `bnomei/kirby3-dotenv` from the project root. `.env.ci` is copied to `.env` in CI.
-- Required env keys: `APP_URL`, `APP_DEBUG`, `AUTH_METHODS`, `EMAIL_*`, `FATHOM_SITE_ID`, `FATHOM_SHARE_PASSWORD`, `SENTRY_DSN`, `SENTRY_ENVIRONMENT`.
+- Required env keys: `APP_URL`, `APP_DEBUG`, `AUTH_METHODS`, `EMAIL_*`, `FATHOM_SITE_ID`, `FATHOM_SHARE_PASSWORD`.
 - `APP_URL` is wired into Kirby's `url` option — important when running behind a reverse proxy so the panel agrees with the browser on host/scheme.
 
 ### Kirby license
@@ -56,7 +56,6 @@ site/config/
   routes.php          # currently only the /feed route
   vite.php            # laravel-vite plugin options
   seo.php             # tobimori/kirby-seo (canonical, locale, robots, sitemap excludes, default closures)
-  sentry.php          # thathoff/kirby-sentry (DSN from env)
   git-content.php     # thathoff/kirby-git-content (auto-commit on non-debug)
   fathom.php          # App\Analytics\Fathom (site id, share password from env)
   securityheaders.php # bnomei/kirby3-security-headers CSP additions (Fathom origin)
@@ -74,7 +73,6 @@ Fathom Analytics is own code, not a plugin (ported from the blaue-funken-neuss s
 - `lukaskleinschmidt/kirby-laravel-vite` — vite() helper
 - `lukaskleinschmidt/kirby-types` — generates `types.php` for IDEs/PHPStan
 - `thathoff/kirby-git-content` — auto-commit content changes from panel
-- `thathoff/kirby-sentry` — Sentry exception reporting
 - `tobimori/kirby-seo` — SEO meta tags, sitemap, robots.txt (replaces the legacy `wearejust/kirby-meta-tags` + `bnomei/kirby3-robots-txt` combo)
 
 ### Content & storage
