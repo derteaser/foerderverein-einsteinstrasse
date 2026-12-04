@@ -49,7 +49,7 @@ columns:
         type: fields
         fields:
           background:
-            type: files
+            type: filepicker
             label: Hintergrundbild
             multiple: false
             layout: cards
