@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "43b7b86884685a9626479fd8440c0f88",
+    "content-hash": "73092ceee78243a70a050aa80a6bff0f",
     "packages": [
         {
             "name": "bnomei/kirby3-dotenv",
@@ -277,47 +277,6 @@
             },
             "time": "2026-05-13T12:42:12+00:00",
             "published-time": "2026-05-13T12:42:36+00:00"
-        },
-        {
-            "name": "bvdputte/kirby-logbook",
-            "version": "1.0.6",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/bvdputte/kirby-logbook.git",
-                "reference": "e50b04d0754585661d7f368429304b5653f4d160"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/bvdputte/kirby-logbook/zipball/e50b04d0754585661d7f368429304b5653f4d160",
-                "reference": "e50b04d0754585661d7f368429304b5653f4d160",
-                "shasum": ""
-            },
-            "require": {
-                "getkirby/composer-installer": "^1.1"
-            },
-            "type": "kirby-plugin",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Bart Vandeputte",
-                    "email": "mail@bartvandeputte.be"
-                }
-            ],
-            "description": "A Kirby 3 panel plugin to visualise the `site/logs` folder in the panel.",
-            "keywords": [
-                "kirby3",
-                "kirby3-plugin",
-                "log"
-            ],
-            "support": {
-                "issues": "https://github.com/bvdputte/kirby-logbook/issues",
-                "source": "https://github.com/bvdputte/kirby-logbook/tree/1.0.6"
-            },
-            "time": "2024-10-18T15:44:59+00:00",
-            "published-time": "2024-10-18T15:46:00+00:00"
         },
         {
             "name": "carbonphp/carbon-doctrine-types",
@@ -2334,67 +2293,6 @@
             "published-time": "2026-11-24T16:22:32+00:00"
         },
         {
-            "name": "jean85/pretty-package-versions",
-            "version": "2.1.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/Jean85/pretty-package-versions.git",
-                "reference": "4d7aa5dab42e2a76d99559706022885de0e18e1a"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/Jean85/pretty-package-versions/zipball/4d7aa5dab42e2a76d99559706022885de0e18e1a",
-                "reference": "4d7aa5dab42e2a76d99559706022885de0e18e1a",
-                "shasum": ""
-            },
-            "require": {
-                "composer-runtime-api": "^2.1.0",
-                "php": "^7.4|^8.0"
-            },
-            "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.2",
-                "jean85/composer-provided-replaced-stub-package": "^1.0",
-                "phpstan/phpstan": "^2.0",
-                "phpunit/phpunit": "^7.5|^8.5|^9.6",
-                "rector/rector": "^2.0",
-                "vimeo/psalm": "^4.3 || ^5.0"
-            },
-            "type": "library",
-            "extra": {
-                "branch-alias": {
-                    "dev-master": "1.x-dev"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Jean85\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Alessandro Lai",
-                    "email": "alessandro.lai85@gmail.com"
-                }
-            ],
-            "description": "A library to get pretty versions strings of installed dependencies",
-            "keywords": [
-                "composer",
-                "package",
-                "release",
-                "versions"
-            ],
-            "support": {
-                "issues": "https://github.com/Jean85/pretty-package-versions/issues",
-                "source": "https://github.com/Jean85/pretty-package-versions/tree/2.1.1"
-            },
-            "time": "2025-03-19T14:43:43+00:00",
-            "published-time": "2025-03-19T14:50:06+00:00"
-        },
-        {
             "name": "laminas/laminas-escaper",
             "version": "2.18.0",
             "source": {
@@ -2752,62 +2650,6 @@
             },
             "time": "2016-12-13T01:01:17+00:00",
             "published-time": "2016-12-13T01:09:21+00:00"
-        },
-        {
-            "name": "nerdcel/kirby-impersonate",
-            "version": "0.0.2",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/nerdcel/kirby-impersonate.git",
-                "reference": "a6935627c2d4ac1e06b4bf95b77c3fafe61e26d3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/nerdcel/kirby-impersonate/zipball/a6935627c2d4ac1e06b4bf95b77c3fafe61e26d3",
-                "reference": "a6935627c2d4ac1e06b4bf95b77c3fafe61e26d3",
-                "shasum": ""
-            },
-            "require": {
-                "getkirby/composer-installer": "^1.2"
-            },
-            "require-dev": {
-                "friendsofphp/php-cs-fixer": "@stable",
-                "getkirby/cms": "^4"
-            },
-            "type": "kirby-plugin",
-            "extra": {
-                "kirby-cms-path": false
-            },
-            "autoload": {
-                "psr-4": {
-                    "Nerdcel\\KirbyImpersonate\\": "src"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Marcel Hieke-Hecht",
-                    "email": "office@marcelhieke.com",
-                    "homepage": "https://marcelhieke.com"
-                }
-            ],
-            "description": "Impersonate kirby users in the panel",
-            "homepage": "https://github.com/nerdcel/kirby-impersonate#readme",
-            "keywords": [
-                "administration",
-                "area",
-                "kirby",
-                "panel"
-            ],
-            "support": {
-                "issues": "https://github.com/nerdcel/kirby-impersonate/issues",
-                "source": "https://github.com/nerdcel/kirby-impersonate/tree/0.0.2"
-            },
-            "time": "2026-07-03T13:56:24+00:00",
-            "published-time": "2026-07-03T13:56:58+00:00"
         },
         {
             "name": "nesbot/carbon",
@@ -3239,42 +3081,6 @@
             },
             "time": "2026-11-18T14:27:19+00:00",
             "published-time": "2026-11-18T14:29:03+00:00"
-        },
-        {
-            "name": "paulmorel/fathom-analytics",
-            "version": "1.0.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/PaulMorel/kirby3-fathom-analytics.git",
-                "reference": "91bb02aecfb936cd326d325fe4bdf4deac5b47d6"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/PaulMorel/kirby3-fathom-analytics/zipball/91bb02aecfb936cd326d325fe4bdf4deac5b47d6",
-                "reference": "91bb02aecfb936cd326d325fe4bdf4deac5b47d6",
-                "shasum": ""
-            },
-            "require": {
-                "getkirby/composer-installer": "^1.1"
-            },
-            "type": "kirby-plugin",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Paul Morel",
-                    "email": "paul@paulmorel.com"
-                }
-            ],
-            "description": "A Kirby 3 plugin for integrating the Fathom Analytics service to your site.",
-            "support": {
-                "issues": "https://github.com/PaulMorel/kirby3-fathom-analytics/issues",
-                "source": "https://github.com/PaulMorel/kirby3-fathom-analytics/tree/v1.0.0"
-            },
-            "time": "2021-10-22T02:44:41+00:00",
-            "published-time": "2021-10-22T02:45:45+00:00"
         },
         {
             "name": "phpmailer/phpmailer",
@@ -3861,104 +3667,6 @@
             "published-time": "2020-12-15T21:34:21+00:00"
         },
         {
-            "name": "sentry/sentry",
-            "version": "4.38.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/getsentry/sentry-php.git",
-                "reference": "9e5f09ccb8f741dde2717f48b1c6df820f95b7c5"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/getsentry/sentry-php/zipball/9e5f09ccb8f741dde2717f48b1c6df820f95b7c5",
-                "reference": "9e5f09ccb8f741dde2717f48b1c6df820f95b7c5",
-                "shasum": ""
-            },
-            "require": {
-                "ext-curl": "*",
-                "ext-json": "*",
-                "ext-mbstring": "*",
-                "guzzlehttp/psr7": "^1.8.4|^2.1.1|^3.0.0",
-                "jean85/pretty-package-versions": "^1.5|^2.0.4",
-                "php": "^7.2|^8.0",
-                "psr/log": "^1.0|^2.0|^3.0",
-                "symfony/options-resolver": "^4.4.30|^5.0.11|^6.0|^7.0|^8.0"
-            },
-            "conflict": {
-                "raven/raven": "*"
-            },
-            "require-dev": {
-                "carthage-software/mago": "1.60.2",
-                "friendsofphp/php-cs-fixer": "^3.4",
-                "guzzlehttp/guzzle": "^7.0|^8.0",
-                "guzzlehttp/promises": "^2.0.3|^3.0.0",
-                "monolog/monolog": "^1.6|^2.0|^3.0",
-                "nyholm/psr7": "^1.8",
-                "open-telemetry/api": "^1.1",
-                "open-telemetry/context": "^1.1",
-                "open-telemetry/exporter-otlp": "^1.1",
-                "open-telemetry/gen-otlp-protobuf": "^1.2.1",
-                "open-telemetry/sdk": "^1.1",
-                "open-telemetry/sem-conv": "^1.27",
-                "phpstan/phpstan": "^2.2",
-                "phpunit/phpunit": "^8.5.52|^9.6.34",
-                "spiral/roadrunner-http": "^3.6",
-                "spiral/roadrunner-worker": "^3.6"
-            },
-            "suggest": {
-                "ext-excimer": "Enable Sentry profiling with the Excimer PHP extension.",
-                "monolog/monolog": "Allow sending log messages to Sentry by using the included Monolog handler."
-            },
-            "type": "library",
-            "autoload": {
-                "files": [
-                    "src/functions.php"
-                ],
-                "psr-4": {
-                    "Sentry\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Sentry",
-                    "email": "accounts@sentry.io"
-                }
-            ],
-            "description": "PHP SDK for Sentry (http://sentry.io)",
-            "homepage": "http://sentry.io",
-            "keywords": [
-                "crash-reporting",
-                "crash-reports",
-                "error-handler",
-                "error-monitoring",
-                "log",
-                "logging",
-                "profiling",
-                "sentry",
-                "tracing"
-            ],
-            "support": {
-                "issues": "https://github.com/getsentry/sentry-php/issues",
-                "source": "https://github.com/getsentry/sentry-php/tree/4.38.0"
-            },
-            "funding": [
-                {
-                    "url": "https://sentry.io/",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://sentry.io/pricing/",
-                    "type": "custom"
-                }
-            ],
-            "time": "2026-11-19T10:49:48+00:00",
-            "published-time": "2026-11-19T11:52:05+00:00"
-        },
-        {
             "name": "symfony/clock",
             "version": "v8.0.8",
             "source": {
@@ -4176,78 +3884,6 @@
             ],
             "time": "2026-11-27T13:38:24+00:00",
             "published-time": "2026-11-27T14:43:29+00:00"
-        },
-        {
-            "name": "symfony/options-resolver",
-            "version": "v8.0.8",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/symfony/options-resolver.git",
-                "reference": "b48bce0a70b914f6953dafbd10474df232ed4de8"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/symfony/options-resolver/zipball/b48bce0a70b914f6953dafbd10474df232ed4de8",
-                "reference": "b48bce0a70b914f6953dafbd10474df232ed4de8",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=8.4",
-                "symfony/deprecation-contracts": "^2.5|^3"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "Symfony\\Component\\OptionsResolver\\": ""
-                },
-                "exclude-from-classmap": [
-                    "/Tests/"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Fabien Potencier",
-                    "email": "fabien@symfony.com"
-                },
-                {
-                    "name": "Symfony Community",
-                    "homepage": "https://symfony.com/contributors"
-                }
-            ],
-            "description": "Provides an improved replacement for the array_replace PHP function",
-            "homepage": "https://symfony.com",
-            "keywords": [
-                "config",
-                "configuration",
-                "options"
-            ],
-            "support": {
-                "source": "https://github.com/symfony/options-resolver/tree/v8.0.8"
-            },
-            "funding": [
-                {
-                    "url": "https://symfony.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/fabpot",
-                    "type": "github"
-                },
-                {
-                    "url": "https://github.com/nicolas-grekas",
-                    "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
-                    "type": "tidelift"
-                }
-            ],
-            "time": "2026-03-30T15:14:47+00:00",
-            "published-time": "2026-03-31T21:31:45+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -5395,52 +5031,6 @@
             "published-time": "2026-10-20T12:46:47+00:00"
         },
         {
-            "name": "thathoff/kirby-sentry",
-            "version": "v3.2.1",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/thathoff/kirby-sentry.git",
-                "reference": "7f903015cdd830d8b99b9365481799e75cbfe3f1"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/thathoff/kirby-sentry/zipball/7f903015cdd830d8b99b9365481799e75cbfe3f1",
-                "reference": "7f903015cdd830d8b99b9365481799e75cbfe3f1",
-                "shasum": ""
-            },
-            "require": {
-                "getkirby/cms": "^3.6.1|^4.0.0|^5.0.0",
-                "getkirby/composer-installer": "^1.1",
-                "sentry/sentry": "^3.1|^4.0"
-            },
-            "type": "kirby-plugin",
-            "extra": {
-                "installer-name": "sentry",
-                "kirby-cms-path": false
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Markus Denhoff",
-                    "email": "markus@denhoff.com"
-                },
-                {
-                    "name": "reinorange GmbH",
-                    "email": "info@reinorange.com"
-                }
-            ],
-            "description": "Sentry integration for Kirby",
-            "support": {
-                "issues": "https://github.com/thathoff/kirby-sentry/issues",
-                "source": "https://github.com/thathoff/kirby-sentry/tree/v3.2.1"
-            },
-            "time": "2025-06-03T10:11:49+00:00",
-            "published-time": "2025-06-03T10:12:45+00:00"
-        },
-        {
             "name": "tobimori/kirby-seo",
             "version": "2.0.1",
             "source": {
@@ -6095,6 +5685,67 @@
             ],
             "time": "2026-09-29T22:11:39+00:00",
             "published-time": "2026-09-29T22:12:43+00:00"
+        },
+        {
+            "name": "jean85/pretty-package-versions",
+            "version": "2.1.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Jean85/pretty-package-versions.git",
+                "reference": "4d7aa5dab42e2a76d99559706022885de0e18e1a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Jean85/pretty-package-versions/zipball/4d7aa5dab42e2a76d99559706022885de0e18e1a",
+                "reference": "4d7aa5dab42e2a76d99559706022885de0e18e1a",
+                "shasum": ""
+            },
+            "require": {
+                "composer-runtime-api": "^2.1.0",
+                "php": "^7.4|^8.0"
+            },
+            "require-dev": {
+                "friendsofphp/php-cs-fixer": "^3.2",
+                "jean85/composer-provided-replaced-stub-package": "^1.0",
+                "phpstan/phpstan": "^2.0",
+                "phpunit/phpunit": "^7.5|^8.5|^9.6",
+                "rector/rector": "^2.0",
+                "vimeo/psalm": "^4.3 || ^5.0"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "1.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Jean85\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Alessandro Lai",
+                    "email": "alessandro.lai85@gmail.com"
+                }
+            ],
+            "description": "A library to get pretty versions strings of installed dependencies",
+            "keywords": [
+                "composer",
+                "package",
+                "release",
+                "versions"
+            ],
+            "support": {
+                "issues": "https://github.com/Jean85/pretty-package-versions/issues",
+                "source": "https://github.com/Jean85/pretty-package-versions/tree/2.1.1"
+            },
+            "time": "2025-03-19T14:43:43+00:00",
+            "published-time": "2025-03-19T14:50:06+00:00"
         },
         {
             "name": "lukaskleinschmidt/kirby-types",

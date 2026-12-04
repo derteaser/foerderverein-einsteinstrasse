@@ -19,7 +19,7 @@
     {!! snippet('seo/head') !!}
     {!! vite(['resources/js/fonts.js', 'resources/css/site.css']) !!}
     <link rel="alternate" type="application/rss+xml" title="Blog" href="{{ site()->url() }}/feed"/>
-    {!! snippet('fathom-analytics-embed') !!}
+    <x-fathom />
 </head>
 <body>
 @if ($showHeaderNavigation)
