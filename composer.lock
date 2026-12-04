@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "73092ceee78243a70a050aa80a6bff0f",
+    "content-hash": "1d42dd205563e24707dda3db0b510f79",
     "packages": [
         {
             "name": "bnomei/kirby3-dotenv",
-            "version": "5.1.0",
+            "version": "6.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bnomei/kirby3-dotenv.git",
-                "reference": "4c8a3357e57f2153219a8c98cbc904f34650a593"
+                "reference": "4b484b0a7df03cb8419f6b434b25f4733a31e054"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bnomei/kirby3-dotenv/zipball/4c8a3357e57f2153219a8c98cbc904f34650a593",
-                "reference": "4c8a3357e57f2153219a8c98cbc904f34650a593",
+                "url": "https://api.github.com/repos/bnomei/kirby3-dotenv/zipball/4b484b0a7df03cb8419f6b434b25f4733a31e054",
+                "reference": "4b484b0a7df03cb8419f6b434b25f4733a31e054",
                 "shasum": ""
             },
             "require": {
@@ -27,7 +27,7 @@
             },
             "require-dev": {
                 "getkirby/cli": "^1.5",
-                "getkirby/cms": "^5.0.0-alpha.4",
+                "getkirby/cms": "^6.0",
                 "larastan/larastan": "^v3.0.0",
                 "laravel/pint": "^1.13",
                 "pestphp/pest": "^v3.5.1",
@@ -40,6 +40,9 @@
             },
             "type": "kirby-plugin",
             "extra": {
+                "kirby": {
+                    "compatible": "^5.0 || ^6.0"
+                },
                 "kirby-cms-path": "tests/kirby"
             },
             "autoload": {
@@ -74,10 +77,10 @@
             ],
             "support": {
                 "issues": "https://github.com/bnomei/kirby3-dotenv/issues",
-                "source": "https://github.com/bnomei/kirby3-dotenv/tree/v5.1.0"
+                "source": "https://github.com/bnomei/kirby3-dotenv/tree/v6.0.0"
             },
-            "time": "2026-05-13T09:50:04+00:00",
-            "published-time": "2026-05-13T09:50:30+00:00"
+            "time": "2026-11-26T13:00:59+00:00",
+            "published-time": "2026-11-26T13:03:37+00:00"
         },
         {
             "name": "bnomei/kirby3-feed",
