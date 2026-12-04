@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "73092ceee78243a70a050aa80a6bff0f",
+    "content-hash": "be970b332493eb51350b06ef03c2521e",
     "packages": [
         {
             "name": "bnomei/kirby3-dotenv",
@@ -81,16 +81,16 @@
         },
         {
             "name": "bnomei/kirby3-feed",
-            "version": "5.2.0",
+            "version": "6.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bnomei/kirby3-feed.git",
-                "reference": "74f585a6a69f864a062826dcf25eeb51cfb56652"
+                "reference": "696cb284d7818f6b70b5dc23662e90a63f4bbf7e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bnomei/kirby3-feed/zipball/74f585a6a69f864a062826dcf25eeb51cfb56652",
-                "reference": "74f585a6a69f864a062826dcf25eeb51cfb56652",
+                "url": "https://api.github.com/repos/bnomei/kirby3-feed/zipball/696cb284d7818f6b70b5dc23662e90a63f4bbf7e",
+                "reference": "696cb284d7818f6b70b5dc23662e90a63f4bbf7e",
                 "shasum": ""
             },
             "require": {
@@ -98,7 +98,7 @@
                 "php": ">=8.2"
             },
             "require-dev": {
-                "getkirby/cms": "^5.0.0-alpha.4",
+                "getkirby/cms": "^6.0",
                 "larastan/larastan": "^v3.0.0",
                 "laravel/pint": "^1.13",
                 "pestphp/pest": "^v3.5.1",
@@ -112,6 +112,9 @@
             },
             "type": "kirby-plugin",
             "extra": {
+                "kirby": {
+                    "compatible": "^5.0 || ^6.0"
+                },
                 "kirby-cms-path": "tests/kirby"
             },
             "autoload": {
@@ -147,10 +150,10 @@
             ],
             "support": {
                 "issues": "https://github.com/bnomei/kirby3-feed/issues",
-                "source": "https://github.com/bnomei/kirby3-feed/tree/v5.2.0"
+                "source": "https://github.com/bnomei/kirby3-feed/tree/v6.0.0"
             },
-            "time": "2026-05-13T14:28:32+00:00",
-            "published-time": "2026-05-13T14:28:59+00:00"
+            "time": "2026-11-26T13:00:57+00:00",
+            "published-time": "2026-11-26T13:03:35+00:00"
         },
         {
             "name": "bnomei/kirby3-recently-modified",

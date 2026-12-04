@@ -9,7 +9,7 @@
         "getkirby/cms": "^5.0",
         "lukaskleinschmidt/kirby-laravel-vite": "^2.2",
         "bnomei/kirby3-dotenv": "^5.0",
-        "bnomei/kirby3-feed": "^5.0",
+        "bnomei/kirby3-feed": "^6.0",
         "leitsch/kirby-blade": "^3.0",
         "tobimori/kirby-seo": "2.0.1",
         "thathoff/kirby-git-content": "^5.3",
