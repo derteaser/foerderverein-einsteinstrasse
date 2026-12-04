@@ -19,13 +19,13 @@ Website for the **Förderverein Familienzentrum Einsteinstraße** (a German pare
 - `composer start` — runs `php -S localhost:8000 -t public/ kirby/router.php`. `-t public/` is required so static assets and the build manifest resolve.
 - `vendor/bin/pest` — run all tests
 - `vendor/bin/pest --filter=SomeTest` — run a single test
-- `composer analyze` — PHPStan level 8 (paths: `site/models`, `site/controllers`)
+- `composer analyze` — PHPStan level 8 (paths: `app`, `site/models`, `site/controllers`)
 - `vendor/bin/kirby types:create` — regenerate `types.php` IDE stubs after blueprint changes
 - `composer.json` config pins `platform.php = "8.4"` so the lock file resolves against 8.4 regardless of dev PHP
 
 ### Environment
 - `.env` (gitignored) is loaded by `bnomei/kirby3-dotenv` from the project root. `.env.ci` is copied to `.env` in CI.
-- Required env keys: `APP_URL`, `APP_DEBUG`, `AUTH_METHODS`, `EMAIL_*`, `FATHOM_*`, `SENTRY_DSN`, `SENTRY_ENVIRONMENT`.
+- Required env keys: `APP_URL`, `APP_DEBUG`, `AUTH_METHODS`, `EMAIL_*`, `FATHOM_SITE_ID`, `FATHOM_SHARE_PASSWORD`, `SENTRY_DSN`, `SENTRY_ENVIRONMENT`.
 - `APP_URL` is wired into Kirby's `url` option — important when running behind a reverse proxy so the panel agrees with the browser on host/scheme.
 
 ### Kirby license
@@ -58,22 +58,21 @@ site/config/
   seo.php             # tobimori/kirby-seo (canonical, locale, robots, sitemap excludes, default closures)
   sentry.php          # thathoff/kirby-sentry (DSN from env)
   git-content.php     # thathoff/kirby-git-content (auto-commit on non-debug)
+  fathom.php          # App\Analytics\Fathom (site id, share password from env)
+  securityheaders.php # bnomei/kirby3-security-headers CSP additions (Fathom origin)
 ```
 
-`paulmorel.fathom-analytics` config stays inline in `config.php` (single block, env-driven). The Blade `ifs` config lives in `site/config/blade.php` once `leitsch/kirby-blade` lands.
+Fathom Analytics is own code, not a plugin (ported from the blaue-funken-neuss site): `App\Analytics\Fathom` (`app/Analytics/Fathom.php`) decides whether to load the tracker (not without `fathom.siteId`, not for admins) and builds the shared-dashboard URL. `<x-fathom />` (`site/templates/components/fathom.blade.php`) emits the script tag, `panel.php` adds a "Statistiken" view button on the site view, and CTA goals are tracked from `resources/js/site.js` via `data-fathom-goal` (the CSP blocks inline `onclick`). The Blade `ifs` config lives in `site/config/blade.php` once `leitsch/kirby-blade` lands.
 
 ### Plugin stack
 - `bnomei/kirby3-dotenv` — env loader (via `loadenv()` global, plugin path: `site/plugins/kirby3-dotenv/global.php`)
 - `bnomei/kirby3-feed` — RSS for the `/feed` route
 - `bnomei/kirby3-recently-modified` — panel sidebar
 - `bnomei/kirby3-security-headers` — security headers
-- `bvdputte/kirby-logbook` — panel activity log
 - `distantnative/retour-for-kirby` — redirects panel
 - `getkirby/cli` — `kirby` CLI binary (`vendor/bin/kirby`)
 - `lukaskleinschmidt/kirby-laravel-vite` — vite() helper
 - `lukaskleinschmidt/kirby-types` — generates `types.php` for IDEs/PHPStan
-- `nerdcel/kirby-impersonate` — admin impersonation
-- `paulmorel/fathom-analytics` — analytics embed snippet
 - `thathoff/kirby-git-content` — auto-commit content changes from panel
 - `thathoff/kirby-sentry` — Sentry exception reporting
 - `tobimori/kirby-seo` — SEO meta tags, sitemap, robots.txt (replaces the legacy `wearejust/kirby-meta-tags` + `bnomei/kirby3-robots-txt` combo)
@@ -98,7 +97,7 @@ site/config/
 - `tests/content/` exists for fixtures but is empty for now — tests currently run against the live `content/` tree.
 
 ### Static analysis
-- `phpstan.neon.dist` at level 8, scoped to `site/models` + `site/controllers`. Kirby's blueprint `__call` field accessors are dynamic; the ignore set in the config suppresses the matching `method.notFound` patterns.
+- `phpstan.neon.dist` at level 8, scoped to `app` + `site/models` + `site/controllers`. Kirby's blueprint `__call` field accessors are dynamic; the ignore set in the config suppresses the matching `method.notFound` patterns.
 - `composer analyze` runs PHPStan with 512M memory.
 - `.phpstan.cache/` is gitignored.
 

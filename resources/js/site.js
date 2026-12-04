@@ -15,5 +15,12 @@ import BigPicture from "bigpicture/src/BigPicture";
       })
     })
   }
+
+  // Fathom goals: links with data-fathom-goal (no inline onclick, the CSP blocks it)
+  document.querySelectorAll('[data-fathom-goal]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      window.fathom?.trackGoal(link.dataset.fathomGoal, 0)
+    })
+  })
 })();
 

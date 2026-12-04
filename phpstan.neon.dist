@@ -7,6 +7,7 @@ parameters:
     treatPhpDocTypesAsCertain: false
 
     paths:
+        - app
         - site/models
         - site/controllers
 

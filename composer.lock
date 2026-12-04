@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "43b7b86884685a9626479fd8440c0f88",
+    "content-hash": "29d883313cc9de16fac860ac5fc705e2",
     "packages": [
         {
             "name": "bnomei/kirby3-dotenv",
@@ -277,47 +277,6 @@
             },
             "time": "2026-05-13T12:42:12+00:00",
             "published-time": "2026-05-13T12:42:36+00:00"
-        },
-        {
-            "name": "bvdputte/kirby-logbook",
-            "version": "1.0.6",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/bvdputte/kirby-logbook.git",
-                "reference": "e50b04d0754585661d7f368429304b5653f4d160"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/bvdputte/kirby-logbook/zipball/e50b04d0754585661d7f368429304b5653f4d160",
-                "reference": "e50b04d0754585661d7f368429304b5653f4d160",
-                "shasum": ""
-            },
-            "require": {
-                "getkirby/composer-installer": "^1.1"
-            },
-            "type": "kirby-plugin",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Bart Vandeputte",
-                    "email": "mail@bartvandeputte.be"
-                }
-            ],
-            "description": "A Kirby 3 panel plugin to visualise the `site/logs` folder in the panel.",
-            "keywords": [
-                "kirby3",
-                "kirby3-plugin",
-                "log"
-            ],
-            "support": {
-                "issues": "https://github.com/bvdputte/kirby-logbook/issues",
-                "source": "https://github.com/bvdputte/kirby-logbook/tree/1.0.6"
-            },
-            "time": "2024-10-18T15:44:59+00:00",
-            "published-time": "2024-10-18T15:46:00+00:00"
         },
         {
             "name": "carbonphp/carbon-doctrine-types",
@@ -2754,62 +2713,6 @@
             "published-time": "2016-12-13T01:09:21+00:00"
         },
         {
-            "name": "nerdcel/kirby-impersonate",
-            "version": "0.0.2",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/nerdcel/kirby-impersonate.git",
-                "reference": "a6935627c2d4ac1e06b4bf95b77c3fafe61e26d3"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/nerdcel/kirby-impersonate/zipball/a6935627c2d4ac1e06b4bf95b77c3fafe61e26d3",
-                "reference": "a6935627c2d4ac1e06b4bf95b77c3fafe61e26d3",
-                "shasum": ""
-            },
-            "require": {
-                "getkirby/composer-installer": "^1.2"
-            },
-            "require-dev": {
-                "friendsofphp/php-cs-fixer": "@stable",
-                "getkirby/cms": "^4"
-            },
-            "type": "kirby-plugin",
-            "extra": {
-                "kirby-cms-path": false
-            },
-            "autoload": {
-                "psr-4": {
-                    "Nerdcel\\KirbyImpersonate\\": "src"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Marcel Hieke-Hecht",
-                    "email": "office@marcelhieke.com",
-                    "homepage": "https://marcelhieke.com"
-                }
-            ],
-            "description": "Impersonate kirby users in the panel",
-            "homepage": "https://github.com/nerdcel/kirby-impersonate#readme",
-            "keywords": [
-                "administration",
-                "area",
-                "kirby",
-                "panel"
-            ],
-            "support": {
-                "issues": "https://github.com/nerdcel/kirby-impersonate/issues",
-                "source": "https://github.com/nerdcel/kirby-impersonate/tree/0.0.2"
-            },
-            "time": "2026-07-03T13:56:24+00:00",
-            "published-time": "2026-07-03T13:56:58+00:00"
-        },
-        {
             "name": "nesbot/carbon",
             "version": "3.15.1",
             "source": {
@@ -3239,42 +3142,6 @@
             },
             "time": "2026-11-18T14:27:19+00:00",
             "published-time": "2026-11-18T14:29:03+00:00"
-        },
-        {
-            "name": "paulmorel/fathom-analytics",
-            "version": "1.0.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/PaulMorel/kirby3-fathom-analytics.git",
-                "reference": "91bb02aecfb936cd326d325fe4bdf4deac5b47d6"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/PaulMorel/kirby3-fathom-analytics/zipball/91bb02aecfb936cd326d325fe4bdf4deac5b47d6",
-                "reference": "91bb02aecfb936cd326d325fe4bdf4deac5b47d6",
-                "shasum": ""
-            },
-            "require": {
-                "getkirby/composer-installer": "^1.1"
-            },
-            "type": "kirby-plugin",
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Paul Morel",
-                    "email": "paul@paulmorel.com"
-                }
-            ],
-            "description": "A Kirby 3 plugin for integrating the Fathom Analytics service to your site.",
-            "support": {
-                "issues": "https://github.com/PaulMorel/kirby3-fathom-analytics/issues",
-                "source": "https://github.com/PaulMorel/kirby3-fathom-analytics/tree/v1.0.0"
-            },
-            "time": "2021-10-22T02:44:41+00:00",
-            "published-time": "2021-10-22T02:45:45+00:00"
         },
         {
             "name": "phpmailer/phpmailer",
