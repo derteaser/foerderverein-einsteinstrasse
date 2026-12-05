@@ -4,20 +4,20 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "73092ceee78243a70a050aa80a6bff0f",
+    "content-hash": "8ba02cecba02f913bf909220dc98b112",
     "packages": [
         {
             "name": "bnomei/kirby3-dotenv",
-            "version": "5.1.0",
+            "version": "6.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bnomei/kirby3-dotenv.git",
-                "reference": "4c8a3357e57f2153219a8c98cbc904f34650a593"
+                "reference": "4b484b0a7df03cb8419f6b434b25f4733a31e054"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bnomei/kirby3-dotenv/zipball/4c8a3357e57f2153219a8c98cbc904f34650a593",
-                "reference": "4c8a3357e57f2153219a8c98cbc904f34650a593",
+                "url": "https://api.github.com/repos/bnomei/kirby3-dotenv/zipball/4b484b0a7df03cb8419f6b434b25f4733a31e054",
+                "reference": "4b484b0a7df03cb8419f6b434b25f4733a31e054",
                 "shasum": ""
             },
             "require": {
@@ -27,7 +27,7 @@
             },
             "require-dev": {
                 "getkirby/cli": "^1.5",
-                "getkirby/cms": "^5.0.0-alpha.4",
+                "getkirby/cms": "^6.0",
                 "larastan/larastan": "^v3.0.0",
                 "laravel/pint": "^1.13",
                 "pestphp/pest": "^v3.5.1",
@@ -40,6 +40,9 @@
             },
             "type": "kirby-plugin",
             "extra": {
+                "kirby": {
+                    "compatible": "^5.0 || ^6.0"
+                },
                 "kirby-cms-path": "tests/kirby"
             },
             "autoload": {
@@ -74,23 +77,23 @@
             ],
             "support": {
                 "issues": "https://github.com/bnomei/kirby3-dotenv/issues",
-                "source": "https://github.com/bnomei/kirby3-dotenv/tree/v5.1.0"
+                "source": "https://github.com/bnomei/kirby3-dotenv/tree/v6.0.0"
             },
-            "time": "2026-05-13T09:50:04+00:00",
-            "published-time": "2026-05-13T09:50:30+00:00"
+            "time": "2026-11-26T13:00:59+00:00",
+            "published-time": "2026-11-26T13:03:37+00:00"
         },
         {
             "name": "bnomei/kirby3-feed",
-            "version": "5.2.0",
+            "version": "6.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bnomei/kirby3-feed.git",
-                "reference": "74f585a6a69f864a062826dcf25eeb51cfb56652"
+                "reference": "696cb284d7818f6b70b5dc23662e90a63f4bbf7e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bnomei/kirby3-feed/zipball/74f585a6a69f864a062826dcf25eeb51cfb56652",
-                "reference": "74f585a6a69f864a062826dcf25eeb51cfb56652",
+                "url": "https://api.github.com/repos/bnomei/kirby3-feed/zipball/696cb284d7818f6b70b5dc23662e90a63f4bbf7e",
+                "reference": "696cb284d7818f6b70b5dc23662e90a63f4bbf7e",
                 "shasum": ""
             },
             "require": {
@@ -98,7 +101,7 @@
                 "php": ">=8.2"
             },
             "require-dev": {
-                "getkirby/cms": "^5.0.0-alpha.4",
+                "getkirby/cms": "^6.0",
                 "larastan/larastan": "^v3.0.0",
                 "laravel/pint": "^1.13",
                 "pestphp/pest": "^v3.5.1",
@@ -112,6 +115,9 @@
             },
             "type": "kirby-plugin",
             "extra": {
+                "kirby": {
+                    "compatible": "^5.0 || ^6.0"
+                },
                 "kirby-cms-path": "tests/kirby"
             },
             "autoload": {
@@ -147,32 +153,38 @@
             ],
             "support": {
                 "issues": "https://github.com/bnomei/kirby3-feed/issues",
-                "source": "https://github.com/bnomei/kirby3-feed/tree/v5.2.0"
+                "source": "https://github.com/bnomei/kirby3-feed/tree/v6.0.0"
             },
-            "time": "2026-05-13T14:28:32+00:00",
-            "published-time": "2026-05-13T14:28:59+00:00"
+            "time": "2026-11-26T13:00:57+00:00",
+            "published-time": "2026-11-26T13:03:35+00:00"
         },
         {
             "name": "bnomei/kirby3-recently-modified",
-            "version": "5.1.0",
+            "version": "6.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bnomei/kirby3-recently-modified.git",
-                "reference": "9f19084f56533f662c3d9024fccf8057c680b798"
+                "reference": "33cfcfb24e1a7e49aa15cfe12dbd233152ea156e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bnomei/kirby3-recently-modified/zipball/9f19084f56533f662c3d9024fccf8057c680b798",
-                "reference": "9f19084f56533f662c3d9024fccf8057c680b798",
+                "url": "https://api.github.com/repos/bnomei/kirby3-recently-modified/zipball/33cfcfb24e1a7e49aa15cfe12dbd233152ea156e",
+                "reference": "33cfcfb24e1a7e49aa15cfe12dbd233152ea156e",
                 "shasum": ""
             },
             "require": {
-                "getkirby/composer-installer": "^1.2"
+                "getkirby/composer-installer": "^1.2",
+                "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "conflict": {
-                "getkirby/cms": "<5.4.0"
+                "getkirby/cms": "<6.0.0 || >=7.0.0"
             },
             "type": "kirby-plugin",
+            "extra": {
+                "kirby": {
+                    "compatible": "^6.0"
+                }
+            },
             "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
@@ -183,7 +195,7 @@
                     "email": "b@bnomei.com"
                 }
             ],
-            "description": "Kirby Section to display recently modified content pages",
+            "description": "Kirby Panel fields for recently modified pages and their editors",
             "keywords": [
                 "changes",
                 "collection",
@@ -201,23 +213,23 @@
             ],
             "support": {
                 "issues": "https://github.com/bnomei/kirby3-recently-modified/issues",
-                "source": "https://github.com/bnomei/kirby3-recently-modified/tree/v5.1.0"
+                "source": "https://github.com/bnomei/kirby3-recently-modified/tree/v6.0.0"
             },
-            "time": "2026-05-13T11:18:29+00:00",
-            "published-time": "2026-05-13T11:18:59+00:00"
+            "time": "2026-11-25T12:33:27+00:00",
+            "published-time": "2026-11-25T12:36:00+00:00"
         },
         {
             "name": "bnomei/kirby3-security-headers",
-            "version": "5.2.0",
+            "version": "6.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bnomei/kirby3-security-headers.git",
-                "reference": "7b1bee1493d3dcfed3b751591bfb5c5e0562e1cb"
+                "reference": "14f18e56a4b9af98b6599c0306fc4dc632e98fb8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bnomei/kirby3-security-headers/zipball/7b1bee1493d3dcfed3b751591bfb5c5e0562e1cb",
-                "reference": "7b1bee1493d3dcfed3b751591bfb5c5e0562e1cb",
+                "url": "https://api.github.com/repos/bnomei/kirby3-security-headers/zipball/14f18e56a4b9af98b6599c0306fc4dc632e98fb8",
+                "reference": "14f18e56a4b9af98b6599c0306fc4dc632e98fb8",
                 "shasum": ""
             },
             "require": {
@@ -226,7 +238,7 @@
                 "php": ">=8.2.0"
             },
             "require-dev": {
-                "getkirby/cms": "^5.0.0-alpha.4",
+                "getkirby/cms": "^6.0",
                 "larastan/larastan": "^v3.0.0",
                 "laravel/pint": "^1.13",
                 "pestphp/pest": "^v3.5.1",
@@ -238,6 +250,9 @@
             },
             "type": "kirby-plugin",
             "extra": {
+                "kirby": {
+                    "compatible": "^5.0 || ^6.0"
+                },
                 "kirby-cms-path": "tests/kirby"
             },
             "autoload": {
@@ -273,10 +288,10 @@
             ],
             "support": {
                 "issues": "https://github.com/bnomei/kirby3-security-headers/issues",
-                "source": "https://github.com/bnomei/kirby3-security-headers/tree/v5.2.0"
+                "source": "https://github.com/bnomei/kirby3-security-headers/tree/v6.0.0"
             },
-            "time": "2026-05-13T12:42:12+00:00",
-            "published-time": "2026-05-13T12:42:36+00:00"
+            "time": "2026-11-26T13:16:01+00:00",
+            "published-time": "2026-11-26T13:16:43+00:00"
         },
         {
             "name": "carbonphp/carbon-doctrine-types",
@@ -355,30 +370,30 @@
         },
         {
             "name": "christian-riesen/base32",
-            "version": "1.6.1",
+            "version": "2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ChristianRiesen/base32.git",
-                "reference": "03082b946c111eb6ab41a98626fee33360c5232c"
+                "reference": "be07b4a4a2d6056975934d71e111c64e7d8babf9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ChristianRiesen/base32/zipball/03082b946c111eb6ab41a98626fee33360c5232c",
-                "reference": "03082b946c111eb6ab41a98626fee33360c5232c",
+                "url": "https://api.github.com/repos/ChristianRiesen/base32/zipball/be07b4a4a2d6056975934d71e111c64e7d8babf9",
+                "reference": "be07b4a4a2d6056975934d71e111c64e7d8babf9",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.2 || ^8.0"
+                "php": "^8.1"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "^2.17",
-                "phpstan/phpstan": "^0.12",
-                "phpunit/phpunit": "^8.5.13 || ^9.5"
+                "friendsofphp/php-cs-fixer": "^3.64",
+                "phpstan/phpstan": "^2.0",
+                "phpunit/phpunit": "^10.5"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.x-dev"
+                    "dev-master": "2.x-dev"
                 }
             },
             "autoload": {
@@ -408,10 +423,10 @@
             ],
             "support": {
                 "issues": "https://github.com/ChristianRiesen/base32/issues",
-                "source": "https://github.com/ChristianRiesen/base32/tree/1.6.1"
+                "source": "https://github.com/ChristianRiesen/base32/tree/2.0.1"
             },
-            "time": "2026-07-11T19:29:43+00:00",
-            "published-time": "2026-07-11T19:32:52+00:00"
+            "time": "2026-07-11T21:00:30+00:00",
+            "published-time": "2026-07-11T21:10:14+00:00"
         },
         {
             "name": "claviska/simpleimage",
@@ -612,27 +627,27 @@
         },
         {
             "name": "distantnative/retour-for-kirby",
-            "version": "5.7.0",
+            "version": "6.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/distantnative/retour-for-kirby.git",
-                "reference": "17717fcb71a50bcd01998e39197aee3fc1a9e352"
+                "reference": "a96778f93fb931d82ebc49378c06c34f87be214d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/distantnative/retour-for-kirby/zipball/17717fcb71a50bcd01998e39197aee3fc1a9e352",
-                "reference": "17717fcb71a50bcd01998e39197aee3fc1a9e352",
+                "url": "https://api.github.com/repos/distantnative/retour-for-kirby/zipball/a96778f93fb931d82ebc49378c06c34f87be214d",
+                "reference": "a96778f93fb931d82ebc49378c06c34f87be214d",
                 "shasum": ""
             },
             "require": {
-                "getkirby/cms": "^4.3.1 || ^5.0",
+                "getkirby/cms": "^6.0",
                 "getkirby/composer-installer": "^1.1",
-                "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0"
+                "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "type": "kirby-plugin",
             "extra": {
                 "kirby": {
-                    "compatible": "^4.3.1 || ^5.0"
+                    "compatible": "^6.0"
                 },
                 "installer-name": "retour",
                 "kirby-cms-path": false
@@ -651,10 +666,10 @@
             "homepage": "https://distantnative.com/retour-for-kirby/",
             "support": {
                 "issues": "https://github.com/distantnative/retour-for-kirby/issues",
-                "source": "https://github.com/distantnative/retour-for-kirby/tree/5.7.0"
+                "source": "https://github.com/distantnative/retour-for-kirby/tree/6.0.1"
             },
-            "time": "2026-10-16T14:16:30+00:00",
-            "published-time": "2026-10-16T14:20:18+00:00"
+            "time": "2026-11-24T19:30:09+00:00",
+            "published-time": "2026-11-24T19:40:36+00:00"
         },
         {
             "name": "doctrine/inflector",
@@ -868,16 +883,16 @@
         },
         {
             "name": "filp/whoops",
-            "version": "2.19.3",
+            "version": "2.19.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filp/whoops.git",
-                "reference": "d5480d53f10069dc4620a39f87e38e8945d47322"
+                "reference": "288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filp/whoops/zipball/d5480d53f10069dc4620a39f87e38e8945d47322",
-                "reference": "d5480d53f10069dc4620a39f87e38e8945d47322",
+                "url": "https://api.github.com/repos/filp/whoops/zipball/288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb",
+                "reference": "288a6cf33ce1fc97118b5e04e8c9ab0b59d261fb",
                 "shasum": ""
             },
             "require": {
@@ -927,7 +942,7 @@
             ],
             "support": {
                 "issues": "https://github.com/filp/whoops/issues",
-                "source": "https://github.com/filp/whoops/tree/2.19.3"
+                "source": "https://github.com/filp/whoops/tree/2.19.4"
             },
             "funding": [
                 {
@@ -935,8 +950,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-09T23:30:17+00:00",
-            "published-time": "2026-11-09T23:32:45+00:00"
+            "time": "2026-12-04T01:02:35+00:00",
+            "published-time": "2026-12-04T01:15:19+00:00"
         },
         {
             "name": "getkirby/cli",
@@ -1010,20 +1025,20 @@
         },
         {
             "name": "getkirby/cms",
-            "version": "5.6.4",
+            "version": "6.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/getkirby/kirby.git",
-                "reference": "40593aeb8c9a5894bad2440403536d0c7a38f487"
+                "reference": "8ebc7024f847ab0358b376c2feadbb0bf973c9ad"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/getkirby/kirby/zipball/40593aeb8c9a5894bad2440403536d0c7a38f487",
-                "reference": "40593aeb8c9a5894bad2440403536d0c7a38f487",
+                "url": "https://api.github.com/repos/getkirby/kirby/zipball/8ebc7024f847ab0358b376c2feadbb0bf973c9ad",
+                "reference": "8ebc7024f847ab0358b376c2feadbb0bf973c9ad",
                 "shasum": ""
             },
             "require": {
-                "christian-riesen/base32": "^1.6.1",
+                "christian-riesen/base32": "^2.0.1",
                 "claviska/simpleimage": "^4.4.2",
                 "composer/semver": "^3.6.0",
                 "erusev/parsedown": "^1.8.0",
@@ -1041,16 +1056,14 @@
                 "ext-simplexml": "*",
                 "filp/whoops": "^2.19.3",
                 "getkirby/composer-installer": "^1.2.1",
-                "laminas/laminas-escaper": "~2.18.0",
+                "laminas/laminas-escaper": "^2.19.0",
+                "lbuchs/webauthn": "^2.2",
                 "michelf/php-smartypants": "^1.8.1",
-                "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
-                "phpmailer/phpmailer": "^7.2.0",
+                "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0",
+                "phpmailer/phpmailer": "^7.3.0",
                 "symfony/polyfill-intl-idn": "^1.43.0",
                 "symfony/polyfill-mbstring": "^1.43.3",
-                "symfony/yaml": "^7.4.23"
-            },
-            "replace": {
-                "symfony/polyfill-php72": "*"
+                "symfony/yaml": "^7.4.25"
             },
             "suggest": {
                 "ext-apcu": "Support for the Apcu cache driver",
@@ -1108,8 +1121,8 @@
                     "type": "custom"
                 }
             ],
-            "time": "2026-11-18T09:10:31+00:00",
-            "published-time": "2026-11-18T09:18:44+00:00"
+            "time": "2026-12-01T14:59:44+00:00",
+            "published-time": "2026-12-01T15:03:22+00:00"
         },
         {
             "name": "getkirby/composer-installer",
@@ -1559,32 +1572,33 @@
         },
         {
             "name": "illuminate/bus",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/bus.git",
-                "reference": "9e70f409c744e0ba6b301fa608bb5b3c8c38669a"
+                "reference": "d37db75d66230cc92d09d6acbc4f20641807ae5e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/bus/zipball/9e70f409c744e0ba6b301fa608bb5b3c8c38669a",
-                "reference": "9e70f409c744e0ba6b301fa608bb5b3c8c38669a",
+                "url": "https://api.github.com/repos/illuminate/bus/zipball/d37db75d66230cc92d09d6acbc4f20641807ae5e",
+                "reference": "d37db75d66230cc92d09d6acbc4f20641807ae5e",
                 "shasum": ""
             },
             "require": {
-                "illuminate/collections": "^12.0",
-                "illuminate/contracts": "^12.0",
-                "illuminate/pipeline": "^12.0",
-                "illuminate/support": "^12.0",
-                "php": "^8.2"
+                "illuminate/collections": "^13.0",
+                "illuminate/conditionable": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/pipeline": "^13.0",
+                "illuminate/support": "^13.0",
+                "php": "^8.3"
             },
             "suggest": {
-                "illuminate/queue": "Required to use closures when chaining jobs (^12.0)."
+                "illuminate/queue": "Required to use closures when chaining jobs (^13.0)."
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -1608,40 +1622,40 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-03-09T13:55:34+00:00",
-            "published-time": "2026-11-24T16:21:05+00:00"
+            "time": "2026-11-04T19:46:23+00:00",
+            "published-time": "2026-12-01T17:10:41+00:00"
         },
         {
             "name": "illuminate/collections",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/collections.git",
-                "reference": "3ba94b5a4c12a8785a6155444a60c9f46cb1898d"
+                "reference": "3a971493ae5cc48a08cf7519934ca44d85771917"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/collections/zipball/3ba94b5a4c12a8785a6155444a60c9f46cb1898d",
-                "reference": "3ba94b5a4c12a8785a6155444a60c9f46cb1898d",
+                "url": "https://api.github.com/repos/illuminate/collections/zipball/3a971493ae5cc48a08cf7519934ca44d85771917",
+                "reference": "3a971493ae5cc48a08cf7519934ca44d85771917",
                 "shasum": ""
             },
             "require": {
-                "illuminate/conditionable": "^12.0",
-                "illuminate/contracts": "^12.0",
-                "illuminate/macroable": "^12.0",
-                "php": "^8.2",
-                "symfony/polyfill-php83": "^1.33",
-                "symfony/polyfill-php84": "^1.33",
-                "symfony/polyfill-php85": "^1.33"
+                "illuminate/conditionable": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/macroable": "^13.0",
+                "php": "^8.3",
+                "symfony/polyfill-php84": "^1.36",
+                "symfony/polyfill-php85": "^1.36",
+                "symfony/polyfill-php86": "^1.36"
             },
             "suggest": {
-                "illuminate/http": "Required to convert collections to API resources (^12.0).",
-                "symfony/var-dumper": "Required to use the dump method (^7.2)."
+                "illuminate/http": "Required to convert collections to API resources (^13.0).",
+                "symfony/var-dumper": "Required to use the dump method (^7.4 || ^8.0)."
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -1669,30 +1683,30 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-11-11T14:33:13+00:00",
-            "published-time": "2026-11-24T16:21:10+00:00"
+            "time": "2026-11-23T14:46:13+00:00",
+            "published-time": "2026-12-01T17:10:46+00:00"
         },
         {
             "name": "illuminate/conditionable",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/conditionable.git",
-                "reference": "ec677967c1f2faf90b8428919124d2184a4c9b49"
+                "reference": "d5f1816d594dd76225352fa44ef358162f05334b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/conditionable/zipball/ec677967c1f2faf90b8428919124d2184a4c9b49",
-                "reference": "ec677967c1f2faf90b8428919124d2184a4c9b49",
+                "url": "https://api.github.com/repos/illuminate/conditionable/zipball/d5f1816d594dd76225352fa44ef358162f05334b",
+                "reference": "d5f1816d594dd76225352fa44ef358162f05334b",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2"
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -1716,32 +1730,32 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2025-05-13T15:08:45+00:00",
-            "published-time": "2026-11-24T16:21:11+00:00"
+            "time": "2026-10-06T02:42:44+00:00",
+            "published-time": "2026-12-01T17:10:49+00:00"
         },
         {
             "name": "illuminate/config",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/config.git",
-                "reference": "7adbf5cc27081d4613e1fa2f4f53e2a4fc91ad53"
+                "reference": "19fda141b20106831e641234805195fcced46fd4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/config/zipball/7adbf5cc27081d4613e1fa2f4f53e2a4fc91ad53",
-                "reference": "7adbf5cc27081d4613e1fa2f4f53e2a4fc91ad53",
+                "url": "https://api.github.com/repos/illuminate/config/zipball/19fda141b20106831e641234805195fcced46fd4",
+                "reference": "19fda141b20106831e641234805195fcced46fd4",
                 "shasum": ""
             },
             "require": {
-                "illuminate/collections": "^12.0",
-                "illuminate/contracts": "^12.0",
-                "php": "^8.2"
+                "illuminate/collections": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -1765,33 +1779,33 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2025-10-26T17:11:19+00:00",
-            "published-time": "2026-11-24T16:21:16+00:00"
+            "time": "2026-10-06T02:42:44+00:00",
+            "published-time": "2026-12-01T17:10:54+00:00"
         },
         {
             "name": "illuminate/container",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/container.git",
-                "reference": "9abe9dba6b3f5220205ce143069c975a601e4294"
+                "reference": "c5caad11f2fff4447be98d832b07b4ee4102c29c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/container/zipball/9abe9dba6b3f5220205ce143069c975a601e4294",
-                "reference": "9abe9dba6b3f5220205ce143069c975a601e4294",
+                "url": "https://api.github.com/repos/illuminate/container/zipball/c5caad11f2fff4447be98d832b07b4ee4102c29c",
+                "reference": "c5caad11f2fff4447be98d832b07b4ee4102c29c",
                 "shasum": ""
             },
             "require": {
-                "illuminate/contracts": "^12.0",
-                "illuminate/reflection": "^12.0",
-                "php": "^8.2",
-                "psr/container": "^1.1.1|^2.0.1",
-                "symfony/polyfill-php84": "^1.33",
-                "symfony/polyfill-php85": "^1.33"
+                "illuminate/contracts": "^13.0",
+                "illuminate/reflection": "^13.0",
+                "php": "^8.3",
+                "psr/container": "^1.1.1 || ^2.0.1",
+                "symfony/polyfill-php84": "^1.36",
+                "symfony/polyfill-php85": "^1.36"
             },
             "provide": {
-                "psr/container-implementation": "1.1|2.0"
+                "psr/container-implementation": "1.1 || 2.0"
             },
             "suggest": {
                 "illuminate/auth": "Required to use the Auth attribute",
@@ -1804,7 +1818,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -1828,32 +1842,32 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-03-16T14:05:01+00:00",
-            "published-time": "2026-11-24T16:21:22+00:00"
+            "time": "2026-10-20T10:26:12+00:00",
+            "published-time": "2026-12-01T17:10:59+00:00"
         },
         {
             "name": "illuminate/contracts",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/contracts.git",
-                "reference": "c16fd7ba7d8e6b8f336639ceb6b7e1ff6ed0efb5"
+                "reference": "4fa4d22b4468015587c12db42d44f40726210cbd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/contracts/zipball/c16fd7ba7d8e6b8f336639ceb6b7e1ff6ed0efb5",
-                "reference": "c16fd7ba7d8e6b8f336639ceb6b7e1ff6ed0efb5",
+                "url": "https://api.github.com/repos/illuminate/contracts/zipball/4fa4d22b4468015587c12db42d44f40726210cbd",
+                "reference": "4fa4d22b4468015587c12db42d44f40726210cbd",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.2",
-                "psr/container": "^1.1.1|^2.0.1",
-                "psr/simple-cache": "^1.0|^2.0|^3.0"
+                "php": "^8.3",
+                "psr/container": "^1.1.1 || ^2.0.1",
+                "psr/simple-cache": "^1.0 || ^2.0 || ^3.0"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -1877,36 +1891,37 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-06-09T13:20:54+00:00",
-            "published-time": "2026-11-24T16:21:24+00:00"
+            "time": "2026-10-29T13:51:55+00:00",
+            "published-time": "2026-12-01T17:11:02+00:00"
         },
         {
             "name": "illuminate/events",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/events.git",
-                "reference": "ff22aa6017bdbd90ace660f50638ed9c580ba555"
+                "reference": "ff4626e9edd1197ed396083bae65ebd8ab61ec49"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/events/zipball/ff22aa6017bdbd90ace660f50638ed9c580ba555",
-                "reference": "ff22aa6017bdbd90ace660f50638ed9c580ba555",
+                "url": "https://api.github.com/repos/illuminate/events/zipball/ff4626e9edd1197ed396083bae65ebd8ab61ec49",
+                "reference": "ff4626e9edd1197ed396083bae65ebd8ab61ec49",
                 "shasum": ""
             },
             "require": {
-                "illuminate/bus": "^12.0",
-                "illuminate/collections": "^12.0",
-                "illuminate/container": "^12.0",
-                "illuminate/contracts": "^12.0",
-                "illuminate/macroable": "^12.0",
-                "illuminate/support": "^12.0",
-                "php": "^8.2"
+                "illuminate/bus": "^13.0",
+                "illuminate/collections": "^13.0",
+                "illuminate/container": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/macroable": "^13.0",
+                "illuminate/reflection": "^13.0",
+                "illuminate/support": "^13.0",
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -1933,48 +1948,50 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-03-05T16:20:14+00:00",
-            "published-time": "2026-11-24T16:21:36+00:00"
+            "time": "2026-11-12T15:10:11+00:00",
+            "published-time": "2026-12-01T17:11:14+00:00"
         },
         {
             "name": "illuminate/filesystem",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/filesystem.git",
-                "reference": "4e2bff4d2ac439db7a2903b8a99bc8dc5c8d5de4"
+                "reference": "3602ee8246537f4721cc9fc2478f87fa2bf7d6c1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/filesystem/zipball/4e2bff4d2ac439db7a2903b8a99bc8dc5c8d5de4",
-                "reference": "4e2bff4d2ac439db7a2903b8a99bc8dc5c8d5de4",
+                "url": "https://api.github.com/repos/illuminate/filesystem/zipball/3602ee8246537f4721cc9fc2478f87fa2bf7d6c1",
+                "reference": "3602ee8246537f4721cc9fc2478f87fa2bf7d6c1",
                 "shasum": ""
             },
             "require": {
-                "illuminate/collections": "^12.0",
-                "illuminate/contracts": "^12.0",
-                "illuminate/macroable": "^12.0",
-                "illuminate/support": "^12.0",
-                "php": "^8.2",
-                "symfony/finder": "^7.2.0"
+                "illuminate/collections": "^13.0",
+                "illuminate/conditionable": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/macroable": "^13.0",
+                "illuminate/support": "^13.0",
+                "php": "^8.3",
+                "symfony/finder": "^7.4.0 || ^8.0.0"
             },
             "suggest": {
                 "ext-fileinfo": "Required to use the Filesystem class.",
                 "ext-ftp": "Required to use the Flysystem FTP driver.",
                 "ext-hash": "Required to use the Filesystem class.",
-                "illuminate/http": "Required for handling uploaded files (^12.0).",
+                "illuminate/http": "Required for handling uploaded files (^13.0).",
+                "illuminate/image": "Required to create images from stored files (^13.0).",
                 "league/flysystem": "Required to use the Flysystem local driver (^3.25.1).",
                 "league/flysystem-aws-s3-v3": "Required to use the Flysystem S3 driver (^3.25.1).",
                 "league/flysystem-ftp": "Required to use the Flysystem FTP driver (^3.25.1).",
                 "league/flysystem-sftp-v3": "Required to use the Flysystem SFTP driver (^3.25.1).",
-                "psr/http-message": "Required to allow Storage::put to accept a StreamInterface (^1.0).",
-                "symfony/filesystem": "Required to enable support for relative symbolic links (^7.2).",
-                "symfony/mime": "Required to enable support for guessing extensions (^7.2)."
+                "psr/http-message": "Required to allow Storage::put to accept a StreamInterface (^1.0 || ^2.0).",
+                "symfony/filesystem": "Required to enable support for relative symbolic links (^7.4 || ^8.0).",
+                "symfony/mime": "Required to enable support for guessing extensions (^7.4 || ^8.0)."
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -2001,21 +2018,21 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-09-28T13:55:57+00:00",
-            "published-time": "2026-11-24T16:21:39+00:00"
+            "time": "2026-11-19T14:20:59+00:00",
+            "published-time": "2026-12-01T17:11:17+00:00"
         },
         {
             "name": "illuminate/macroable",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/macroable.git",
-                "reference": "e295d62d89dcdb87e2b1bd70dd14d074a0ed73cc"
+                "reference": "819da7c238593c2a6f64f8cc09fb9526928736d2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/macroable/zipball/e295d62d89dcdb87e2b1bd70dd14d074a0ed73cc",
-                "reference": "e295d62d89dcdb87e2b1bd70dd14d074a0ed73cc",
+                "url": "https://api.github.com/repos/illuminate/macroable/zipball/819da7c238593c2a6f64f8cc09fb9526928736d2",
+                "reference": "819da7c238593c2a6f64f8cc09fb9526928736d2",
                 "shasum": ""
             },
             "require": {
@@ -2024,7 +2041,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -2048,36 +2065,37 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-03-30T19:05:19+00:00",
-            "published-time": "2026-11-24T16:21:51+00:00"
+            "time": "2026-10-06T02:42:44+00:00",
+            "published-time": "2026-12-01T17:11:30+00:00"
         },
         {
             "name": "illuminate/pipeline",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/pipeline.git",
-                "reference": "b6a14c20d69a44bf0a6fba664a00d23ca71770ee"
+                "reference": "13c712c5cf8415bedc710a8ebe4421389709367f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/pipeline/zipball/b6a14c20d69a44bf0a6fba664a00d23ca71770ee",
-                "reference": "b6a14c20d69a44bf0a6fba664a00d23ca71770ee",
+                "url": "https://api.github.com/repos/illuminate/pipeline/zipball/13c712c5cf8415bedc710a8ebe4421389709367f",
+                "reference": "13c712c5cf8415bedc710a8ebe4421389709367f",
                 "shasum": ""
             },
             "require": {
-                "illuminate/contracts": "^12.0",
-                "illuminate/macroable": "^12.0",
-                "illuminate/support": "^12.0",
-                "php": "^8.2"
+                "illuminate/conditionable": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/macroable": "^13.0",
+                "illuminate/support": "^13.0",
+                "php": "^8.3"
             },
             "suggest": {
-                "illuminate/database": "Required to use database transactions (^12.0)."
+                "illuminate/database": "Required to use database transactions (^13.0)."
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -2101,32 +2119,32 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2025-08-20T13:36:50+00:00",
-            "published-time": "2026-11-24T16:22:03+00:00"
+            "time": "2026-10-21T11:30:00+00:00",
+            "published-time": "2026-12-01T17:11:42+00:00"
         },
         {
             "name": "illuminate/reflection",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/reflection.git",
-                "reference": "348cf5da9de89b596d7723be6425fb048e2bf4bb"
+                "reference": "a4e899496e3c4952fe5082f8d71512be7177add8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/reflection/zipball/348cf5da9de89b596d7723be6425fb048e2bf4bb",
-                "reference": "348cf5da9de89b596d7723be6425fb048e2bf4bb",
+                "url": "https://api.github.com/repos/illuminate/reflection/zipball/a4e899496e3c4952fe5082f8d71512be7177add8",
+                "reference": "a4e899496e3c4952fe5082f8d71512be7177add8",
                 "shasum": ""
             },
             "require": {
-                "illuminate/collections": "^12.0",
-                "illuminate/contracts": "^12.0",
-                "php": "^8.2"
+                "illuminate/collections": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -2153,21 +2171,21 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-02-25T15:25:18+00:00",
-            "published-time": "2026-11-24T16:22:07+00:00"
+            "time": "2026-10-06T02:42:44+00:00",
+            "published-time": "2026-12-01T17:11:46+00:00"
         },
         {
             "name": "illuminate/support",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/support.git",
-                "reference": "ffd7e110a06b200b3828d8433f17029daa95f552"
+                "reference": "a4d2925608218ba75fee489c959433d6d8739583"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/support/zipball/ffd7e110a06b200b3828d8433f17029daa95f552",
-                "reference": "ffd7e110a06b200b3828d8433f17029daa95f552",
+                "url": "https://api.github.com/repos/illuminate/support/zipball/a4d2925608218ba75fee489c959433d6d8739583",
+                "reference": "a4d2925608218ba75fee489c959433d6d8739583",
                 "shasum": ""
             },
             "require": {
@@ -2175,15 +2193,14 @@
                 "ext-ctype": "*",
                 "ext-filter": "*",
                 "ext-mbstring": "*",
-                "illuminate/collections": "^12.0",
-                "illuminate/conditionable": "^12.0",
-                "illuminate/contracts": "^12.0",
-                "illuminate/macroable": "^12.0",
-                "illuminate/reflection": "^12.0",
+                "illuminate/collections": "^13.0",
+                "illuminate/conditionable": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/macroable": "^13.0",
+                "illuminate/reflection": "^13.0",
                 "nesbot/carbon": "^3.8.4",
-                "php": "^8.2",
-                "symfony/polyfill-php83": "^1.33",
-                "symfony/polyfill-php85": "^1.33",
+                "php": "^8.3",
+                "symfony/polyfill-php85": "^1.36",
                 "voku/portable-ascii": "^2.0.2"
             },
             "conflict": {
@@ -2193,20 +2210,20 @@
                 "spatie/once": "*"
             },
             "suggest": {
-                "illuminate/filesystem": "Required to use the Composer class (^12.0).",
-                "laravel/serializable-closure": "Required to use the once function (^1.3|^2.0).",
+                "illuminate/filesystem": "Required to use the Composer class (^13.0).",
+                "laravel/serializable-closure": "Required to use the once function (^2.0.10).",
                 "league/commonmark": "Required to use Str::markdown() and Stringable::markdown() (^2.7).",
-                "league/uri": "Required to use the Uri class (^7.5.1).",
+                "league/uri": "Required to use the Uri class (^7.6).",
                 "ramsey/uuid": "Required to use Str::uuid() (^4.7).",
-                "symfony/process": "Required to use the Composer class (^7.2).",
-                "symfony/uid": "Required to use Str::ulid() (^7.2).",
-                "symfony/var-dumper": "Required to use the dd function (^7.2).",
+                "symfony/process": "Required to use the Composer class (^7.4 || ^8.0).",
+                "symfony/uid": "Required to use Str::ulid() (^7.4 || ^8.0).",
+                "symfony/var-dumper": "Required to use the dd function (^7.4 || ^8.0).",
                 "vlucas/phpdotenv": "Required to use the Env class and env helper (^5.6.1)."
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -2234,38 +2251,40 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-11-10T14:59:47+00:00",
-            "published-time": "2026-11-24T16:22:21+00:00"
+            "time": "2026-12-01T16:53:57+00:00",
+            "published-time": "2026-12-01T17:12:00+00:00"
         },
         {
             "name": "illuminate/view",
-            "version": "v12.74.0",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/illuminate/view.git",
-                "reference": "5de166e2e196965f0da9d5da5223894cc360721e"
+                "reference": "6a0573ed7bedd3e57cc7c2c85ff820fd045f48e4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/illuminate/view/zipball/5de166e2e196965f0da9d5da5223894cc360721e",
-                "reference": "5de166e2e196965f0da9d5da5223894cc360721e",
+                "url": "https://api.github.com/repos/illuminate/view/zipball/6a0573ed7bedd3e57cc7c2c85ff820fd045f48e4",
+                "reference": "6a0573ed7bedd3e57cc7c2c85ff820fd045f48e4",
                 "shasum": ""
             },
             "require": {
                 "ext-tokenizer": "*",
-                "illuminate/collections": "^12.0",
-                "illuminate/container": "^12.0",
-                "illuminate/contracts": "^12.0",
-                "illuminate/events": "^12.0",
-                "illuminate/filesystem": "^12.0",
-                "illuminate/macroable": "^12.0",
-                "illuminate/support": "^12.0",
-                "php": "^8.2"
+                "illuminate/collections": "^13.0",
+                "illuminate/conditionable": "^13.0",
+                "illuminate/container": "^13.0",
+                "illuminate/contracts": "^13.0",
+                "illuminate/events": "^13.0",
+                "illuminate/filesystem": "^13.0",
+                "illuminate/macroable": "^13.0",
+                "illuminate/reflection": "^13.0",
+                "illuminate/support": "^13.0",
+                "php": "^8.3"
             },
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "12.x-dev"
+                    "dev-master": "13.0.x-dev"
                 }
             },
             "autoload": {
@@ -2289,33 +2308,33 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-11-16T16:18:35+00:00",
-            "published-time": "2026-11-24T16:22:32+00:00"
+            "time": "2026-11-17T09:00:38+00:00",
+            "published-time": "2026-12-01T17:12:10+00:00"
         },
         {
             "name": "laminas/laminas-escaper",
-            "version": "2.18.0",
+            "version": "2.19.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laminas/laminas-escaper.git",
-                "reference": "06f211dfffff18d91844c1f55250d5d13c007e18"
+                "reference": "766b8583bbf64be9d3330e7a075197f54c46f642"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laminas/laminas-escaper/zipball/06f211dfffff18d91844c1f55250d5d13c007e18",
-                "reference": "06f211dfffff18d91844c1f55250d5d13c007e18",
+                "url": "https://api.github.com/repos/laminas/laminas-escaper/zipball/766b8583bbf64be9d3330e7a075197f54c46f642",
+                "reference": "766b8583bbf64be9d3330e7a075197f54c46f642",
                 "shasum": ""
             },
             "require": {
                 "ext-ctype": "*",
                 "ext-mbstring": "*",
-                "php": "~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0"
+                "php": "~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
             },
             "conflict": {
                 "zendframework/zend-escaper": "*"
             },
             "require-dev": {
-                "infection/infection": "^0.31.0",
+                "infection/infection": "^0.32.0",
                 "laminas/laminas-coding-standard": "~3.1.0",
                 "phpunit/phpunit": "^11.5.42",
                 "psalm/plugin-phpunit": "^0.19.5",
@@ -2347,12 +2366,58 @@
             },
             "funding": [
                 {
-                    "url": "https://funding.communitybridge.org/projects/laminas-project",
-                    "type": "community_bridge"
+                    "url": "https://crowdfunding.linuxfoundation.org/initiatives/laminas-project",
+                    "type": "custom"
                 }
             ],
-            "time": "2025-10-14T18:31:13+00:00",
-            "published-time": "2025-10-14T19:13:23+00:00"
+            "time": "2026-11-10T12:33:38+00:00",
+            "published-time": "2026-11-10T12:34:26+00:00"
+        },
+        {
+            "name": "lbuchs/webauthn",
+            "version": "v2.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/lbuchs/WebAuthn.git",
+                "reference": "20adb4a240c3997bd8cac7dc4dde38ab0bea0ed1"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/lbuchs/WebAuthn/zipball/20adb4a240c3997bd8cac7dc4dde38ab0bea0ed1",
+                "reference": "20adb4a240c3997bd8cac7dc4dde38ab0bea0ed1",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.0.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "lbuchs\\WebAuthn\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Lukas Buchs",
+                    "role": "Developer"
+                }
+            ],
+            "description": "A simple PHP WebAuthn (FIDO2) server library",
+            "homepage": "https://github.com/lbuchs/webauthn",
+            "keywords": [
+                "Authentication",
+                "webauthn"
+            ],
+            "support": {
+                "issues": "https://github.com/lbuchs/WebAuthn/issues",
+                "source": "https://github.com/lbuchs/WebAuthn/tree/v2.2.0"
+            },
+            "time": "2024-07-04T07:17:40+00:00",
+            "published-time": "2024-07-04T11:09:04+00:00"
         },
         {
             "name": "league/climate",
@@ -2485,27 +2550,28 @@
         },
         {
             "name": "leitsch/kirby-blade",
-            "version": "3.1.1",
+            "version": "4.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/lukasleitsch/kirby-blade.git",
-                "reference": "e645e6c19563e452a2be04aa19db3a8ac180ae3a"
+                "reference": "1905f5ddb7f24278628b8e19fad09a3f6234ff6b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/lukasleitsch/kirby-blade/zipball/e645e6c19563e452a2be04aa19db3a8ac180ae3a",
-                "reference": "e645e6c19563e452a2be04aa19db3a8ac180ae3a",
+                "url": "https://api.github.com/repos/lukasleitsch/kirby-blade/zipball/1905f5ddb7f24278628b8e19fad09a3f6234ff6b",
+                "reference": "1905f5ddb7f24278628b8e19fad09a3f6234ff6b",
                 "shasum": ""
             },
             "require": {
-                "getkirby/cms": "^4.0|^5.0",
+                "getkirby/cms": "^5.0|^6.0",
                 "getkirby/composer-installer": "^1.2",
-                "illuminate/config": "^12.0",
-                "illuminate/view": "^12.0",
-                "php": "^8.2"
+                "illuminate/config": "^13.0",
+                "illuminate/view": "^13.0",
+                "php": "^8.4"
             },
             "require-dev": {
-                "laravel/pint": "^1.14"
+                "laravel/pint": "^1.14",
+                "pestphp/pest": "^5.0"
             },
             "type": "kirby-plugin",
             "extra": {
@@ -2527,17 +2593,9 @@
                 {
                     "name": "Lukas Leitsch",
                     "email": "lukas@leitsch.org"
-                },
-                {
-                    "name": "Fabian Michael",
-                    "email": "hallo@fabianmichael.de"
-                },
-                {
-                    "name": "Ahmet Bora",
-                    "email": "ahmet@getkirby.com"
                 }
             ],
-            "description": "Enable Laravel Blade Template Engine for Kirby 4 and Kirby 5",
+            "description": "Enable Laravel Blade Template Engine for Kirby 5 and Kirby 6",
             "keywords": [
                 "blade",
                 "kirby",
@@ -2550,10 +2608,10 @@
             ],
             "support": {
                 "issues": "https://github.com/lukasleitsch/kirby-blade/issues",
-                "source": "https://github.com/lukasleitsch/kirby-blade/tree/3.1.1"
+                "source": "https://github.com/lukasleitsch/kirby-blade/tree/4.0.1"
             },
-            "time": "2025-06-18T14:16:00+00:00",
-            "published-time": "2025-06-18T14:17:05+00:00"
+            "time": "2026-11-25T16:32:06+00:00",
+            "published-time": "2026-11-25T16:33:49+00:00"
         },
         {
             "name": "lukaskleinschmidt/kirby-laravel-vite",
@@ -2653,16 +2711,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.15.1",
+            "version": "3.15.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/ce0e5636fae7d1e99856eb70cae4c719a284aa08",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1",
                 "shasum": ""
             },
             "require": {
@@ -2681,13 +2739,13 @@
             "require-dev": {
                 "doctrine/dbal": "^3.6.3 || ^4.0",
                 "doctrine/orm": "^2.15.2 || ^3.0",
-                "friendsofphp/php-cs-fixer": "^v3.87.1",
-                "kylekatarnls/multi-tester": "^2.5.3",
-                "phpmd/phpmd": "^3.0@dev",
+                "friendsofphp/php-cs-fixer": "^3.95.32",
+                "kylekatarnls/multi-tester": "^2.6.1",
+                "phpmd/phpmd": "^3.0.0",
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^2.1.22",
-                "phpunit/phpunit": "^10.5.53",
-                "squizlabs/php_codesniffer": "^3.13.4 || ^4.0.0"
+                "phpstan/phpstan": "^2.3.7",
+                "phpunit/phpunit": "^10.5.67",
+                "squizlabs/php_codesniffer": "^4.0.4"
             },
             "bin": [
                 "bin/carbon"
@@ -2755,8 +2813,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T14:32:48+00:00",
-            "published-time": "2026-10-25T14:41:05+00:00"
+            "time": "2026-12-02T10:25:43+00:00",
+            "published-time": "2026-12-02T10:36:48+00:00"
         },
         {
             "name": "opis/json-schema",
@@ -3084,16 +3142,16 @@
         },
         {
             "name": "phpmailer/phpmailer",
-            "version": "v7.3.0",
+            "version": "v7.4.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHPMailer/PHPMailer.git",
-                "reference": "d99b27ac13b658d8e3639b112f9153d57a57a552"
+                "reference": "4ddb1d8485a4216f8a97beaf185361669c619dc2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHPMailer/PHPMailer/zipball/d99b27ac13b658d8e3639b112f9153d57a57a552",
-                "reference": "d99b27ac13b658d8e3639b112f9153d57a57a552",
+                "url": "https://api.github.com/repos/PHPMailer/PHPMailer/zipball/4ddb1d8485a4216f8a97beaf185361669c619dc2",
+                "reference": "4ddb1d8485a4216f8a97beaf185361669c619dc2",
                 "shasum": ""
             },
             "require": {
@@ -3154,7 +3212,7 @@
             "description": "PHPMailer is a full-featured email creation and transfer class for PHP",
             "support": {
                 "issues": "https://github.com/PHPMailer/PHPMailer/issues",
-                "source": "https://github.com/PHPMailer/PHPMailer/tree/v7.3.0"
+                "source": "https://github.com/PHPMailer/PHPMailer/tree/v7.4.1"
             },
             "funding": [
                 {
@@ -3162,8 +3220,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-30T17:22:41+00:00",
-            "published-time": "2026-11-30T17:23:38+00:00"
+            "time": "2026-12-04T10:35:10+00:00",
+            "published-time": "2026-12-04T10:35:39+00:00"
         },
         {
             "name": "phpoption/phpoption",
@@ -3818,23 +3876,23 @@
         },
         {
             "name": "symfony/finder",
-            "version": "v7.4.25",
+            "version": "v8.0.14",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/finder.git",
-                "reference": "9e170627d10f300da6854be9efbfe3040f17716e"
+                "reference": "4a93f8c95fabc35fcfd2f5dbb29d138d3fe98f43"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/finder/zipball/9e170627d10f300da6854be9efbfe3040f17716e",
-                "reference": "9e170627d10f300da6854be9efbfe3040f17716e",
+                "url": "https://api.github.com/repos/symfony/finder/zipball/4a93f8c95fabc35fcfd2f5dbb29d138d3fe98f43",
+                "reference": "4a93f8c95fabc35fcfd2f5dbb29d138d3fe98f43",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.2"
+                "php": ">=8.4"
             },
             "require-dev": {
-                "symfony/filesystem": "^6.4|^7.0|^8.0"
+                "symfony/filesystem": "^7.4|^8.0"
             },
             "type": "library",
             "autoload": {
@@ -3862,7 +3920,7 @@
             "description": "Finds files and directories via an intuitive fluent interface",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/finder/tree/v7.4.25"
+                "source": "https://github.com/symfony/finder/tree/v8.0.14"
             },
             "funding": [
                 {
@@ -3882,8 +3940,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-27T13:38:24+00:00",
-            "published-time": "2026-11-27T14:43:29+00:00"
+            "time": "2026-06-27T08:56:37+00:00",
+            "published-time": "2026-06-27T09:27:08+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -4396,87 +4454,6 @@
             "published-time": "2026-09-30T10:23:32+00:00"
         },
         {
-            "name": "symfony/polyfill-php83",
-            "version": "v1.43.0",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/symfony/polyfill-php83.git",
-                "reference": "80ccff923a8d61f73ebe9da0aa94e25232f004ce"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-php83/zipball/80ccff923a8d61f73ebe9da0aa94e25232f004ce",
-                "reference": "80ccff923a8d61f73ebe9da0aa94e25232f004ce",
-                "shasum": ""
-            },
-            "require": {
-                "php": ">=7.2"
-            },
-            "type": "library",
-            "extra": {
-                "thanks": {
-                    "url": "https://github.com/symfony/polyfill",
-                    "name": "symfony/polyfill"
-                }
-            },
-            "autoload": {
-                "files": [
-                    "bootstrap.php"
-                ],
-                "psr-4": {
-                    "Symfony\\Polyfill\\Php83\\": ""
-                },
-                "classmap": [
-                    "Resources/stubs"
-                ]
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Nicolas Grekas",
-                    "email": "p@tchwork.com"
-                },
-                {
-                    "name": "Symfony Community",
-                    "homepage": "https://symfony.com/contributors"
-                }
-            ],
-            "description": "Symfony polyfill backporting some PHP 8.3+ features to lower PHP versions",
-            "homepage": "https://symfony.com",
-            "keywords": [
-                "compatibility",
-                "polyfill",
-                "portable",
-                "shim"
-            ],
-            "support": {
-                "source": "https://github.com/symfony/polyfill-php83/tree/v1.43.0"
-            },
-            "funding": [
-                {
-                    "url": "https://symfony.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/fabpot",
-                    "type": "github"
-                },
-                {
-                    "url": "https://github.com/nicolas-grekas",
-                    "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
-                    "type": "tidelift"
-                }
-            ],
-            "time": "2026-09-25T15:50:05+00:00",
-            "published-time": "2026-09-30T10:23:43+00:00"
-        },
-        {
             "name": "symfony/polyfill-php84",
             "version": "v1.43.0",
             "source": {
@@ -4637,6 +4614,87 @@
             ],
             "time": "2026-10-30T15:20:09+00:00",
             "published-time": "2026-11-15T14:20:22+00:00"
+        },
+        {
+            "name": "symfony/polyfill-php86",
+            "version": "v1.43.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/polyfill-php86.git",
+                "reference": "8840df45b24f33a49dc419fa18dc0057231ae1d8"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/polyfill-php86/zipball/8840df45b24f33a49dc419fa18dc0057231ae1d8",
+                "reference": "8840df45b24f33a49dc419fa18dc0057231ae1d8",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "type": "library",
+            "extra": {
+                "thanks": {
+                    "url": "https://github.com/symfony/polyfill",
+                    "name": "symfony/polyfill"
+                }
+            },
+            "autoload": {
+                "files": [
+                    "bootstrap.php"
+                ],
+                "psr-4": {
+                    "Symfony\\Polyfill\\Php86\\": ""
+                },
+                "classmap": [
+                    "Resources/stubs"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Nicolas Grekas",
+                    "email": "p@tchwork.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Symfony polyfill backporting some PHP 8.6+ features to lower PHP versions",
+            "homepage": "https://symfony.com",
+            "keywords": [
+                "compatibility",
+                "polyfill",
+                "portable",
+                "shim"
+            ],
+            "support": {
+                "source": "https://github.com/symfony/polyfill-php86/tree/v1.43.0"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://github.com/nicolas-grekas",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2026-09-25T15:46:47+00:00",
+            "published-time": "2026-09-30T10:23:43+00:00"
         },
         {
             "name": "symfony/polyfill-time",
@@ -4978,28 +5036,33 @@
         },
         {
             "name": "thathoff/kirby-git-content",
-            "version": "v5.5.1",
+            "version": "v6.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thathoff/kirby-git-content.git",
-                "reference": "26c0370884b0de753e433ee53c11a02a046aa744"
+                "reference": "48e8e56444972536a10c3e3c0bb6f4e64665ed30"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thathoff/kirby-git-content/zipball/26c0370884b0de753e433ee53c11a02a046aa744",
-                "reference": "26c0370884b0de753e433ee53c11a02a046aa744",
+                "url": "https://api.github.com/repos/thathoff/kirby-git-content/zipball/48e8e56444972536a10c3e3c0bb6f4e64665ed30",
+                "reference": "48e8e56444972536a10c3e3c0bb6f4e64665ed30",
                 "shasum": ""
             },
             "require": {
                 "czproject/git-php": "^4.4.0",
-                "getkirby/composer-installer": "^1.2"
+                "getkirby/composer-installer": "^1.2",
+                "php": ">=8.3"
             },
             "require-dev": {
+                "getkirby/cms": "^6.0",
                 "phpstan/phpstan": "^2.0",
                 "squizlabs/php_codesniffer": "^3.10"
             },
             "type": "kirby-plugin",
             "extra": {
+                "kirby": {
+                    "compatible": "^6.0"
+                },
                 "installer-name": "git-content",
                 "kirby-cms-path": false
             },
@@ -5027,21 +5090,21 @@
                 "issues": "https://github.com/thathoff/kirby-git-content/issues",
                 "source": "https://github.com/thathoff/kirby-git-content"
             },
-            "time": "2026-10-20T12:46:33+00:00",
-            "published-time": "2026-10-20T12:46:47+00:00"
+            "time": "2026-11-26T10:18:47+00:00",
+            "published-time": "2026-11-26T10:19:00+00:00"
         },
         {
             "name": "tobimori/kirby-seo",
-            "version": "2.0.1",
+            "version": "3.0.0-rc.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/tobimori/kirby-seo.git",
-                "reference": "4e79a55b3ad7d12672d65c823f509f9851f68048"
+                "reference": "0d1f4fe3d3bdc51e4bee31f379e0fa04837a07de"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/tobimori/kirby-seo/zipball/4e79a55b3ad7d12672d65c823f509f9851f68048",
-                "reference": "4e79a55b3ad7d12672d65c823f509f9851f68048",
+                "url": "https://api.github.com/repos/tobimori/kirby-seo/zipball/0d1f4fe3d3bdc51e4bee31f379e0fa04837a07de",
+                "reference": "0d1f4fe3d3bdc51e4bee31f379e0fa04837a07de",
                 "shasum": ""
             },
             "require": {
@@ -5053,11 +5116,11 @@
             },
             "require-dev": {
                 "carthage-software/mago": "^1.58.2",
-                "getkirby/cli": "^1.8.0",
-                "getkirby/cms": "^5.0.0",
+                "getkirby/cli": "^2.1.0",
+                "getkirby/cms": "^6.0.0",
                 "league/html-to-markdown": "^5.1",
                 "spatie/schema-org": "^5.0",
-                "tobimori/kirby-agents": "^0.1.1",
+                "tobimori/kirby-agents": "^1.0.0-rc.2",
                 "tobimori/kirby-queues": "^1.1.0"
             },
             "suggest": {
@@ -5069,6 +5132,9 @@
             },
             "type": "kirby-plugin",
             "extra": {
+                "kirby": {
+                    "compatible": "^6.0"
+                },
                 "kirby-cms-path": false
             },
             "autoload": {
@@ -5090,7 +5156,7 @@
             "homepage": "https://github.com/tobimori/kirby-seo#readme",
             "support": {
                 "issues": "https://github.com/tobimori/kirby-seo/issues",
-                "source": "https://github.com/tobimori/kirby-seo/tree/2.0.1"
+                "source": "https://github.com/tobimori/kirby-seo/tree/3.0.0-rc.1"
             },
             "funding": [
                 {
@@ -5102,8 +5168,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-24T11:19:36+00:00",
-            "published-time": "2026-10-24T11:19:51+00:00"
+            "time": "2026-11-28T14:04:24+00:00",
+            "published-time": "2026-11-28T14:06:42+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
@@ -5746,53 +5812,6 @@
             },
             "time": "2025-03-19T14:43:43+00:00",
             "published-time": "2025-03-19T14:50:06+00:00"
-        },
-        {
-            "name": "lukaskleinschmidt/kirby-types",
-            "version": "2.0.3",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/lukaskleinschmidt/kirby-types.git",
-                "reference": "a047af35fb45cf18c72fbf1e611e9f39e3184167"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/lukaskleinschmidt/kirby-types/zipball/a047af35fb45cf18c72fbf1e611e9f39e3184167",
-                "reference": "a047af35fb45cf18c72fbf1e611e9f39e3184167",
-                "shasum": ""
-            },
-            "require": {
-                "getkirby/composer-installer": "^1.2",
-                "php": "^8.0",
-                "phpdocumentor/reflection-docblock": "^5.3"
-            },
-            "require-dev": {
-                "getkirby/cli": "^1.1",
-                "getkirby/cms": "^3.9"
-            },
-            "type": "kirby-plugin",
-            "autoload": {
-                "psr-4": {
-                    "LukasKleinschmidt\\Types\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Lukas Kleinschmidt",
-                    "email": "contact@kleinschmidt.mozmail.com"
-                }
-            ],
-            "description": "Kirby Types",
-            "support": {
-                "issues": "https://github.com/lukaskleinschmidt/kirby-types/issues",
-                "source": "https://github.com/lukaskleinschmidt/kirby-types/tree/2.0.3"
-            },
-            "time": "2026-03-30T11:27:06+00:00",
-            "published-time": "2026-03-30T11:28:10+00:00"
         },
         {
             "name": "masterminds/html5",
@@ -9179,7 +9198,9 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {},
+    "stability-flags": {
+        "tobimori/kirby-seo": 5
+    },
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {

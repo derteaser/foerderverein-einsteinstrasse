@@ -2,10 +2,10 @@ title: Einfache Seite
 
 columns:
   - width: 2/3
-      fields:
-        text:
-          label: Text
-          type: writer
+    fields:
+      text:
+        label: Text
+        type: writer
   - width: 1/3
     sections:
       meta:

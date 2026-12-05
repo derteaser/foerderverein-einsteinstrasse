@@ -28,7 +28,7 @@ columns:
         type: fields
         fields:
           persons:
-            type: pages
+            type: pagepicker
             label: Personen
             required: true
             template: person
