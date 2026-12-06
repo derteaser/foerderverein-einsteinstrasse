@@ -111,3 +111,13 @@ Fathom Analytics is own code, not a plugin (ported from the blaue-funken-neuss s
 
 - `.prettierrc.json`: PHP via `@prettier/plugin-php`, `singleQuote: true`, `trailingCommaPHP: true`, `printWidth: 120`. Templates/snippets indent 2 spaces (`.editorconfig`).
 - Page models add `@method` PHPDoc tags for their blueprint fields. `types.php` provides full IDE/PHPStan stubs (regenerate after blueprint changes).
+
+## Search Console (`gsc` MCP)
+
+`.mcp.json` points the `gsc` MCP server (read-only) at `sc-domain:foerderverein-familienzentrum-einsteinstrasse-neuss.de`. Use it, or the `/gsc-insights` skill, for SEO questions.
+
+- Before changing a page's title, meta description, H1 or slug, or before deleting, merging or moving a page, check its performance (`advanced_search_analytics` filtered by page, last 90 days). Mention its clicks, impressions and top queries in your proposal. Pages that still get traffic need a redirect when their URL changes.
+- Before adding new pages, run `cannibalization_check` and `content_gaps` so the new page doesn't compete with an existing one.
+- Only state numbers that a GSC tool returned. Run `verify_claim` before putting figures in commits or reports.
+- URL → source: Kirby maps `/a/b/` to `content/<n_>a/<n_>b/<template>.txt` (numeric prefixes are dropped in URLs; `slugs: de`). The template is in `site/templates/` or `resources/views/`. Custom routes are in `site/config/routes.php`.
+- Meta tags, canonical, robots and sitemap come from `tobimori/kirby-seo` (`site/config/seo.php`). `content/` is tracked in this repo, so title/description changes can be made in the content files directly.

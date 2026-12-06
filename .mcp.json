@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "gsc": {
+      "command": "npx",
+      "args": ["-y", "suganthan-gsc-mcp@2.5.1"],
+      "env": {
+        "GSC_AUTH_MODE": "oauth",
+        "GSC_OAUTH_SECRETS_FILE": "${HOME}/.config/gsc-mcp/client_secrets.json",
+        "GSC_SCOPES": "readonly",
+        "GSC_SITE_URL": "sc-domain:foerderverein-familienzentrum-einsteinstrasse-neuss.de"
+      }
+    }
+  }
+}
