@@ -6,7 +6,7 @@
     "homepage": "https://www.foerderverein-familienzentrum-einsteinstrasse-neuss.de",
     "require": {
         "php": "~8.4.0",
-        "getkirby/cms": "^5.0",
+        "getkirby/cms": "^6.0",
         "lukaskleinschmidt/kirby-laravel-vite": "^2.2",
         "bnomei/kirby3-dotenv": "^5.0",
         "bnomei/kirby3-feed": "^5.0",
