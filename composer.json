@@ -13,7 +13,7 @@
         "leitsch/kirby-blade": "^3.0",
         "tobimori/kirby-seo": "2.0.1",
         "thathoff/kirby-git-content": "^5.3",
-        "distantnative/retour-for-kirby": "^5.5",
+        "distantnative/retour-for-kirby": "^6.0",
         "bnomei/kirby3-recently-modified": "^5.0",
         "getkirby/cli": "^2.0",
         "bnomei/kirby3-security-headers": "^5.1"
