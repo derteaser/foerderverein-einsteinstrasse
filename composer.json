@@ -16,7 +16,7 @@
         "distantnative/retour-for-kirby": "^5.5",
         "bnomei/kirby3-recently-modified": "^5.0",
         "getkirby/cli": "^2.0",
-        "bnomei/kirby3-security-headers": "^5.1"
+        "bnomei/kirby3-security-headers": "^6.0"
     },
     "require-dev": {
       "pestphp/pest": "^4.0",
