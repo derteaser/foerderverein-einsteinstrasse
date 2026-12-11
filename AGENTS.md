@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository powers the public website of the **Förderverein Familienzentrum Einsteinstraße** (a German parents' association supporting an evangelical family centre in Neuss). Kirby CMS 5 + Vite/Tailwind 4.
+This repository powers the public website of the **Förderverein Familienzentrum Einsteinstraße** (a German parents' association supporting an evangelical family centre in Neuss). Kirby CMS 6 + Vite/Tailwind 4.
 
 Use this file for project context that is easy to miss from quick code scanning.
 
@@ -28,7 +28,7 @@ This is a community-trust site (parents, supporters) — keep things accessible:
 - Production lives at `https://www.foerderverein-familienzentrum-einsteinstrasse-neuss.de` on a shared-hosting Apache server.
 - Deploy is SSH `git pull && composer install --no-dev` triggered by GitHub Actions on push to `main`.
 - PHP 8.4 (`php84` binary on prod).
-- Kirby 5 license is required for production; activate locally via panel, then SCP `site/config/.license` to the server. The file is gitignored.
+- A Kirby license is required for production; activate locally via panel, then SCP `site/config/.license` to the server. The file is gitignored.
 
 ## Things to avoid
 
