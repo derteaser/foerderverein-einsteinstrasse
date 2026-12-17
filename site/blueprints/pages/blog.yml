@@ -3,14 +3,14 @@ icon: page
 
 columns:
   - width: 2/3
-      sections:
-        listed:
-          extends: sections/articles
-          headline: Veröffentlichte Artikel
-          status: listed
-          layout: cardlets
-          image:
-            cover: true
+    sections:
+      listed:
+        extends: sections/articles
+        headline: Veröffentlichte Artikel
+        status: listed
+        layout: cardlets
+        image:
+          cover: true
   - width: 1/3
     sections:
       drafts:

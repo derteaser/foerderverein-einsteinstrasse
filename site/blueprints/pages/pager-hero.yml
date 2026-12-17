@@ -48,7 +48,7 @@ columns:
         type: fields
         fields:
           cover:
-            type: files
+            type: filepicker
             multiple: false
             layout: cards
             query: page.images

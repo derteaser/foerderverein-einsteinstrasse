@@ -3,7 +3,7 @@
 use App\Analytics\Fathom;
 use Kirby\Cms\App;
 use Kirby\Panel\Site as PanelSite;
-use Kirby\Panel\Ui\Buttons\ViewButtons;
+use Kirby\Panel\Ui\Button\ViewButtons;
 
 /**
  * The site view's buttons as Kirby renders them, without their random keys.
@@ -16,7 +16,7 @@ function siteViewButtons(App $app, ?array $only = null): array {
         $buttons =
             $only === null
                 ? new PanelSite($app->site())->buttons()
-                : new ViewButtons('site', model: $app->site(), buttons: $only)->render();
+                : new ViewButtons(buttons: $only, view: 'site', model: $app->site())->render();
 
         return array_values(
             array_map(function (array $button): array {
@@ -75,11 +75,12 @@ it('reads the session only when tracking is on', function (string $siteId, bool 
     // Reading the user reads the session cookie, which makes Kirby treat the
     // response as private and can keep the page out of the page cache.
     $app = $this->createApplication(['options' => ['fathom.siteId' => $siteId]]);
-    // Kirby's Auth keeps `false` in $user until the current user is looked up.
-    // The test setup has already looked it up once, so start from scratch.
-    $user = new ReflectionProperty(Kirby\Cms\Auth::class, 'user');
-    $user->setValue($app->auth(), false);
-    $lookedUp = fn(): bool => $user->getValue($app->auth()) !== false;
+    // Kirby's user handler keeps `false` in $current until the current user is
+    // looked up. The test setup has already looked it up once, so start from scratch.
+    $handler = new ReflectionProperty(Kirby\Auth\Auth::class, 'user')->getValue($app->auth());
+    $current = new ReflectionProperty(Kirby\Auth\User::class, 'current');
+    $current->setValue($handler, false);
+    $lookedUp = fn(): bool => $current->getValue($handler) !== false;
 
     Fathom::scriptUrl($app);
 
