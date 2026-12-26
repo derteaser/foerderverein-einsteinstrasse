@@ -6,21 +6,20 @@
     "homepage": "https://www.foerderverein-familienzentrum-einsteinstrasse-neuss.de",
     "require": {
         "php": "~8.4.0",
-        "getkirby/cms": "^5.0",
+        "getkirby/cms": "^6.0",
         "lukaskleinschmidt/kirby-laravel-vite": "^2.2",
-        "bnomei/kirby3-dotenv": "^5.0",
-        "bnomei/kirby3-feed": "^5.0",
-        "leitsch/kirby-blade": "^3.0",
-        "tobimori/kirby-seo": "2.0.1",
-        "thathoff/kirby-git-content": "^5.3",
-        "distantnative/retour-for-kirby": "^5.5",
-        "bnomei/kirby3-recently-modified": "^5.0",
+        "bnomei/kirby3-dotenv": "^6.0",
+        "bnomei/kirby3-feed": "^6.0",
+        "leitsch/kirby-blade": "^4.0",
+        "tobimori/kirby-seo": "^3.0@RC",
+        "thathoff/kirby-git-content": "^6.0",
+        "distantnative/retour-for-kirby": "^6.0",
+        "bnomei/kirby3-recently-modified": "^6.0",
         "getkirby/cli": "^2.0",
-        "bnomei/kirby3-security-headers": "^5.1"
+        "bnomei/kirby3-security-headers": "^6.0"
     },
     "require-dev": {
       "pestphp/pest": "^4.0",
-      "lukaskleinschmidt/kirby-types": "^2.0",
       "derteaser/kirby-testing": "^1.2",
       "phpstan/phpstan": "^2.1"
     },
