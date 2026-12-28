@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "73092ceee78243a70a050aa80a6bff0f",
+    "content-hash": "8afdbfb0b25995a28b9f588a71204ce9",
     "packages": [
         {
             "name": "bnomei/kirby3-dotenv",
@@ -4974,28 +4974,33 @@
         },
         {
             "name": "thathoff/kirby-git-content",
-            "version": "v5.5.1",
+            "version": "v6.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thathoff/kirby-git-content.git",
-                "reference": "26c0370884b0de753e433ee53c11a02a046aa744"
+                "reference": "48e8e56444972536a10c3e3c0bb6f4e64665ed30"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thathoff/kirby-git-content/zipball/26c0370884b0de753e433ee53c11a02a046aa744",
-                "reference": "26c0370884b0de753e433ee53c11a02a046aa744",
+                "url": "https://api.github.com/repos/thathoff/kirby-git-content/zipball/48e8e56444972536a10c3e3c0bb6f4e64665ed30",
+                "reference": "48e8e56444972536a10c3e3c0bb6f4e64665ed30",
                 "shasum": ""
             },
             "require": {
                 "czproject/git-php": "^4.4.0",
-                "getkirby/composer-installer": "^1.2"
+                "getkirby/composer-installer": "^1.2",
+                "php": ">=8.3"
             },
             "require-dev": {
+                "getkirby/cms": "^6.0",
                 "phpstan/phpstan": "^2.0",
                 "squizlabs/php_codesniffer": "^3.10"
             },
             "type": "kirby-plugin",
             "extra": {
+                "kirby": {
+                    "compatible": "^6.0"
+                },
                 "installer-name": "git-content",
                 "kirby-cms-path": false
             },
@@ -5023,8 +5028,8 @@
                 "issues": "https://github.com/thathoff/kirby-git-content/issues",
                 "source": "https://github.com/thathoff/kirby-git-content"
             },
-            "time": "2026-10-20T12:46:33+00:00",
-            "published-time": "2026-10-20T12:46:47+00:00"
+            "time": "2026-11-26T10:18:47+00:00",
+            "published-time": "2026-11-26T10:19:00+00:00"
         },
         {
             "name": "tobimori/kirby-seo",

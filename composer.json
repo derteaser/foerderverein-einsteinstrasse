@@ -12,7 +12,7 @@
         "bnomei/kirby3-feed": "^5.0",
         "leitsch/kirby-blade": "^3.0",
         "tobimori/kirby-seo": "2.0.1",
-        "thathoff/kirby-git-content": "^5.3",
+        "thathoff/kirby-git-content": "^6.0",
         "distantnative/retour-for-kirby": "^5.5",
         "bnomei/kirby3-recently-modified": "^5.0",
         "getkirby/cli": "^2.0",
