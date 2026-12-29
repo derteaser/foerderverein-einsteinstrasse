@@ -18,12 +18,12 @@
     "@tailwindcss/typography": "0.5.20",
     "@tailwindcss/vite": "4.3.5",
     "bigpicture": "2.6.4",
-    "laravel-vite-plugin": "3.2.1",
+    "laravel-vite-plugin": "3.2.2",
     "prettier": "3.10.3",
     "prettier-plugin-tailwindcss": "0.8.1",
     "remixicon": "4.9.1",
     "tailwindcss": "4.3.5",
-    "vite": "8.4.4"
+    "vite": "8.4.6"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.31.0"
 }
