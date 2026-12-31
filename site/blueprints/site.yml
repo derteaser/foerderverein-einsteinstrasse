@@ -85,4 +85,4 @@ tabs:
     fields:
       footer_navigation:
         label: Footer
-        type: pages
+        type: pagepicker

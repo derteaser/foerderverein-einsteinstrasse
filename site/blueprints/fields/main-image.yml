@@ -1,5 +1,5 @@
 label: Hauptbild
-type: files
+type: filepicker
 query: page.images
 multiple: false
 layout: cards
